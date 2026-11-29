@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:51:21.949Z",
+  "generatedAt": "2026-11-29T08:39:00.825Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,31 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "The return of the Xenon flash bug – Radxa Dragon Q8B edition",
+      "source": "CNX Software",
+      "date": "2026-11-29",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "As I’m reviewing the Radxa Dragon Q8B single board computer, I noticed the board would hang (black screen, no SSH access) every time I took a photo with my DSLR camera. Let’s investigate. After running sbc-bench.sh on the board successfully, I switched to the...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "The return of the Xenon flash bug – Radxa Dragon Q8B edition\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/"
+    },
     {
       "title": "VZMORE iX9 Max mini PC review – Part 3: Ubuntu 26.04 Linux",
       "source": "CNX Software",
@@ -2614,31 +2639,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "SparkFun IoT RedBoard ESP32-P4 – Arduino UNO-like ESP32-P4 v3.x development boards with WiFi 6 or PoE options\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/11/09/sparkfun-iot-redboard-esp32-p4-arduino-uno-like-esp32-p4-v3-x-development-boards-with-wifi-6-or-poe-options/"
-    },
-    {
-      "title": "Procolored K13 Lite DTF printer review – Custom apparel printing with printer, curing oven, and heat press",
-      "source": "CNX Software",
-      "date": "2026-11-08",
-      "product": "ESP32 Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "Back in May, we wrote about the Procolored X One 3-in-1 laser engraver with UV and UV-DTF color printing, and the company contacted us a few months later for a review. But instead of having us review the laser engraver, they proposed that we test their K13...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "Procolored K13 Lite DTF printer review – Custom apparel printing with printer, curing oven, and heat press\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/08/procolored-k13-lite-dtf-printer-review-custom-apparel-printing-with-printer-curing-oven-and-heat-press/"
     }
   ]
 }
