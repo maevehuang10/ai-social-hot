@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:56:58.819Z",
+  "generatedAt": "2026-12-06T08:45:58.712Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,35 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards",
+      "source": "CNX Software",
+      "date": "2026-12-06",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Radxa has introduced the CM-A7, a Raspberry Pi CM5-compatible Compute Module powered by an Allwinner A733 octa-core Arm Cortex-A76/A55 SoC with a 3 TOPS NPU, paired with up to 16GB of LPDDR5 memory and optional eMMC flash. The 55 x 40 mm compute module...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/"
+    },
     {
       "title": "ESP32 developer ecosystem angle",
       "source": "Espressif Systems",
@@ -32,6 +61,32 @@
       "hook": "A small module can shape the whole connected product experience.",
       "post": "ESP32 content works best when it connects the module to a real device workflow: connectivity, control, UI, sensing, and deployment.",
       "url": "https://www.linkedin.com/company/espressif-systems",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "LoRaWAN solution content worth tracking",
+      "source": "RAKwireless",
+      "product": "LoRa Module",
+      "score": 95,
+      "formats": [
+        "LinkedIn Post",
+        "Carousel",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "LoRa",
+        "LoRaWAN",
+        "Gateway"
+      ],
+      "value": "Useful for explaining complete LoRaWAN solutions to B2B users, including modules, gateways, sensor nodes, and cloud workflows.",
+      "summary": "Track how LoRaWAN brands turn hardware into complete deployment stories.",
+      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
+      "post": "A strong LoRaWAN post should not only mention module specs. It should show the full deployment chain: sensor node, gateway, cloud, and the business problem it solves.",
+      "url": "https://www.linkedin.com/company/rakwireless/",
       "date": "2026-12-05"
     },
     {
@@ -86,32 +141,6 @@
       "hook": "Not every sensing solution needs a camera.",
       "post": "Radar sensing can be explained through practical spaces: bathroom, bedroom, entryway, or care facility. Start with the pain point, then explain why camera-free sensing matters.",
       "url": "",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "LoRaWAN solution content worth tracking",
-      "source": "RAKwireless",
-      "product": "LoRa Module",
-      "score": 95,
-      "formats": [
-        "LinkedIn Post",
-        "Carousel",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "LoRa",
-        "LoRaWAN",
-        "Gateway"
-      ],
-      "value": "Useful for explaining complete LoRaWAN solutions to B2B users, including modules, gateways, sensor nodes, and cloud workflows.",
-      "summary": "Track how LoRaWAN brands turn hardware into complete deployment stories.",
-      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
-      "post": "A strong LoRaWAN post should not only mention module specs. It should show the full deployment chain: sensor node, gateway, cloud, and the business problem it solves.",
-      "url": "https://www.linkedin.com/company/rakwireless/",
       "date": "2026-12-05"
     },
     {
@@ -509,31 +538,6 @@
       "url": "https://www.cnx-software.com/2026/12/01/sonoff-launches-pro-ct-pro-3pct120-three-phase-wi-fi-power-meter/"
     },
     {
-      "title": "GEEKOM A5 2027 Edition review – Part 3: Ubuntu 26.04 on an AMD Ryzen 7 7730U mini PC",
-      "source": "CNX Software",
-      "date": "2026-12-01",
-      "product": "WiFi Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "WiFi",
-        "Smart Home",
-        "Wireless Module"
-      ],
-      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
-      "summary": "After checking out the GEEKOM A5 2027 Edition hardware with an unboxing and a teardown in the first part of the review, we tested the AMD Ryzen 7 7730U mini PC on Windows 11 in the second part. We’ve now had time to test it with Ubuntu 26.04, so we’ll report...",
-      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
-      "post": "GEEKOM A5 2027 Edition review – Part 3: Ubuntu 26.04 on an AMD Ryzen 7 7730U mini PC\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/01/geekom-a5-2027-edition-review-part-3-ubuntu-26-04-on-an-amd-ryzen-7-7730u-mini-pc/"
-    },
-    {
       "title": "Quectel and Canonical partner to accelerate IoT development",
       "source": "IoT Now",
       "date": "2026-12-01",
@@ -557,6 +561,31 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Quectel and Canonical partner to accelerate IoT development\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/01/159605-quectel-canonical-odm-partner-programme-ubuntu-iot/"
+    },
+    {
+      "title": "GEEKOM A5 2027 Edition review – Part 3: Ubuntu 26.04 on an AMD Ryzen 7 7730U mini PC",
+      "source": "CNX Software",
+      "date": "2026-12-01",
+      "product": "WiFi Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "WiFi",
+        "Smart Home",
+        "Wireless Module"
+      ],
+      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
+      "summary": "After checking out the GEEKOM A5 2027 Edition hardware with an unboxing and a teardown in the first part of the review, we tested the AMD Ryzen 7 7730U mini PC on Windows 11 in the second part. We’ve now had time to test it with Ubuntu 26.04, so we’ll report...",
+      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
+      "post": "GEEKOM A5 2027 Edition review – Part 3: Ubuntu 26.04 on an AMD Ryzen 7 7730U mini PC\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/01/geekom-a5-2027-edition-review-part-3-ubuntu-26-04-on-an-amd-ryzen-7-7730u-mini-pc/"
     },
     {
       "title": "Geniatech APC3588-V2 Edge AI Box combines Rockchip RK3588 SoC and RK1828 LLM accelerator card",
@@ -2612,31 +2641,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "VZMORE iX9 Max (U9-185H) mini PC review – Part 1: Specs, unboxing, teardown, and first boot\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/11/12/vzmore-ix9-max-u9-185h-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/"
-    },
-    {
-      "title": "WeAct Logic Analyzer V2 – A $10 USB 3.0 logic analyzer board compatible with Sigrok/Pulseview (fork)",
-      "source": "CNX Software",
-      "date": "2026-11-12",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "WeAct Studio Logic Analyzer V2 is a low-cost, small WCH CH32H417 board designed to be used as a 16-channel USB 3.0 logic analyzer with up to 200 MHz sample rate. The company says the board runs three different “apps”: logic analyzer, USB-serial + DAP, or...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "WeAct Logic Analyzer V2 – A $10 USB 3.0 logic analyzer board compatible with Sigrok/Pulseview (fork)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/12/weact-logic-analyzer-v2-a-10-usb-3-0-logic-analyzer-board-compatible-with-sigrok-pulseview/"
     }
   ]
 }
