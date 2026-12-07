@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:45:58.712Z",
+  "generatedAt": "2026-12-07T09:43:42.185Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,89 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "Purism Librem 5 v2 RISC-V Linux smartphone features RVA23-compliant SpacemiT K3 SoC (Crowdfunding)",
+      "source": "CNX Software",
+      "date": "2026-12-07",
+      "product": "BLE Module",
+      "score": 92,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Purism Librem 5 v2 is a privacy-focused Linux smartphone powered by an RVA23-compliant SpacemiT K3 octa-core RISC-V processor paired with 8GB of RAM and 128GB of storage. The RISC-V Linux smartphone also features a 5.7-inch touchscreen display, 4G LTE, GPS,...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Purism Librem 5 v2 RISC-V Linux smartphone features RVA23-compliant SpacemiT K3 SoC (Crowdfunding)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/07/purism-librem-5-v2-risc-v-linux-smartphone-features-rva23-compliant-spacemit-k3-soc/"
+    },
+    {
+      "title": "ESP32-S3 watch-like development kit features 1.69-inch full color round e-paper display",
+      "source": "CNX Software",
+      "date": "2026-12-07",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "We’ve seen plenty of ESP32-based round display boards and rectangular e-paper display boards, but we had yet to see an ESP32-S3-powered circular color e-paper development kit. That’s just what the Waveshare ESP32-S3-ePaper-1.69-ER2 has to offer. The...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "ESP32-S3 watch-like development kit features 1.69-inch full color round e-paper display\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/07/esp32-s3-watch-like-development-kit-features-1-69-inch-full-color-round-e-paper-display/"
+    },
+    {
+      "title": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile",
+      "source": "IoT Now",
+      "date": "2026-12-07",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Nokia, NVIDIA and T-Mobile run Physical AI applications on AI-RAN at Dignity Health Sports Park, with Vaidio Vision AI and Serve Robotics robots. The post Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile appeared first on...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/07/159660-nokia-nvidia-ai-ran-physical-ai-t-mobile/"
+    },
     {
       "title": "Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards",
       "source": "CNX Software",
@@ -2558,89 +2641,6 @@
       "hook": "A small module can shape the whole connected product experience.",
       "post": "Tektronix 1 Series low-cost DPO oscilloscopes support AI-assisted control, start at just $450\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/11/13/tektronix-1-series-low-cost-dpo-oscilloscopes-support-ai-assisted-control-start-at-just-450/"
-    },
-    {
-      "title": "HIYD ultrathin health tracker attaches to the back of regular watches (Crowdfunding)",
-      "source": "CNX Software",
-      "date": "2026-11-12",
-      "product": "BLE Module",
-      "score": 93,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "HIYD is a compact and thin (2.7mm) health and fitness tracker that attaches to the back of a regular wristwatch and looks very similar to the Azume One, which we wrote about last month. Developed by San Jose-based HIYD, the device adds heart rate, sleep,...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "HIYD ultrathin health tracker attaches to the back of regular watches (Crowdfunding)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/12/hiyd-2-7mm-health-tracker-attaches-to-the-back-of-regular-watches/"
-    },
-    {
-      "title": "Lumissil IS31CS9202/IS32CS9202 Cortex-M0+ MCUs integrate serial video bus (SBV), LumiBus, and capacitive touch-key controller",
-      "source": "CNX Software",
-      "date": "2026-11-12",
-      "product": "ESP32 Module",
-      "score": 93,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "Lumissil Microsystems IS31CS9202 and IS32CS9202 are 50 MHz Cortex-M0+ microcontrollers for industrial, consumer, and automotive applications with a serial video bus (SVB), a LumiBus LED controller, and a capacitive touch-key controller. Both chips come with...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "Lumissil IS31CS9202/IS32CS9202 Cortex-M0+ MCUs integrate serial video bus (SBV), LumiBus, and capacitive touch-key controller\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/12/lumissil-is31cs9202-is32cs9202-cortex-m0-mcus-integrate-serial-video-bus-sbv-lumibus-and-capacitive-touch-key-controller/"
-    },
-    {
-      "title": "VZMORE iX9 Max (U9-185H) mini PC review – Part 1: Specs, unboxing, teardown, and first boot",
-      "source": "CNX Software",
-      "date": "2026-11-12",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "VZMORE sent us a review sample of the iX9 Max mini PC powered by an Intel Core Ultra 9 185H 16-core/22-thread Meteor Lake processor clocked at up to 5.1 GHz, paired with 24 GB of LPDDR5-5600 memory and a 1 TB NVMe SSD. It supports up to four simultaneous...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "VZMORE iX9 Max (U9-185H) mini PC review – Part 1: Specs, unboxing, teardown, and first boot\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/12/vzmore-ix9-max-u9-185h-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/"
     }
   ]
 }
