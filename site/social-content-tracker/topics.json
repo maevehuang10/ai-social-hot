@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:43:42.185Z",
+  "generatedAt": "2026-12-08T11:48:05.547Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,81 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "Qualcomm IPQ9670 or IPQ5210 embedded networking boards target Wi-Fi 8 applications, feature 10GbE and 2.5GbE RJ45 ports",
+      "source": "CNX Software",
+      "date": "2026-12-08",
+      "product": "WiFi Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "WiFi",
+        "Smart Home",
+        "Wireless Module"
+      ],
+      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
+      "summary": "Compex Systems has launched two Wi-Fi 8 reference design boards with one or two 10GbE ports and four or five 2.5GbE ports, plus two M.2 Key-E PCIe Gen3 sockets for Wi-Fi 8 modules. The AP.JU01.1 embedded board is based on the Qualcomm IPQ9670 penta-core...",
+      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
+      "post": "Qualcomm IPQ9670 or IPQ5210 embedded networking boards target Wi-Fi 8 applications, feature 10GbE and 2.5GbE RJ45 ports\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/08/qualcomm-ipq9670-or-ipq5210-embedded-networking-boards-target-wi-fi-8-applications-feature-10gbe-and-2-5gbe-rj45-ports/"
+    },
+    {
+      "title": "GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller",
+      "source": "CNX Software",
+      "date": "2026-12-08",
+      "product": "Cellular IoT Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "NB-IoT",
+        "Cat.1",
+        "Cellular IoT"
+      ],
+      "value": "Useful for turning current industry news into content about remote monitoring, logistics, global coverage, and wide-area connected devices.",
+      "summary": "GIGABYTE’s latest family of BRIX mini PCs is based on Intel Core Series 3 “Wildcat Lake” processors and includes the GB-BRC7-350 (Core 7 350), GB-BRC5-320 (Core 5 320), and GB-BRC3-304 (Core 3 304). I would have said that it was yet another Wildcat Lake mini...",
+      "hook": "Wide-area IoT starts with the right connectivity choice.",
+      "post": "GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller\n\nThis is a useful signal for IoT brands and product teams watching Cellular IoT Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/08/gigabyte-wildcat-lake-mini-pc-supports-up-to-96gb-ddr5-so-dimm-memory-m-2-ufs-module-features-realtek-rtl9151-2-5gbe-controller/"
+    },
+    {
+      "title": "HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block",
+      "source": "CNX Software",
+      "date": "2026-12-08",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "The HiSilicon Hi3403V100 is a quad-core Cortex-A55 processor designed for 4K AI Vision applications such as smart cameras and drones, with 10.4 TOPS of AI performance and a motor control block for PTZ and autofocus. The chip also integrates a 4Kp60...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/08/hisilicon-hi3403v100-4k-ai-vision-soc-offers-cortex-a55-cores-10-4-tops-of-ai-performance-motor-control-block/"
+    },
     {
       "title": "Purism Librem 5 v2 RISC-V Linux smartphone features RVA23-compliant SpacemiT K3 SoC (Crowdfunding)",
       "source": "CNX Software",
@@ -37,6 +112,60 @@
       "url": "https://www.cnx-software.com/2026/12/07/purism-librem-5-v2-risc-v-linux-smartphone-features-rva23-compliant-spacemit-k3-soc/"
     },
     {
+      "title": "Visibility, Security and Simple Localisation: Scaling IoT Across APAC",
+      "source": "IoT Now",
+      "date": "2026-12-07",
+      "product": "BLE Module",
+      "score": 89,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "A passenger vehicle stays in service for 12.8 years, and a smart meter for 15. The connectivity contracts behind them usually run for three to five. OPEN PDF IN BROWSER … Continued The post Visibility, Security and Simple Localisation: Scaling IoT Across APAC...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Visibility, Security and Simple Localisation: Scaling IoT Across APAC\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/07/159501-visibility-security-and-simple-localisation-scaling-iot-across-apac/"
+    },
+    {
+      "title": "WeAct ESP32-S31 Core Board – A Compact WiFi 6, BLE 5.4, and Zigbee/Thread board with 44 GPIO pins",
+      "source": "CNX Software",
+      "date": "2026-12-07",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "WeAct ESP32-S31 Core Board is a compact (55.7 x 40 mm), low-cost wireless RISC-V development board that exposes 44 GPIOs through three 2.54mm pitch headers (and one test point). Based on the ESP32-S31-WROOM-3 module, the RISC-V board also features 16 MB...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "WeAct ESP32-S31 Core Board – A Compact WiFi 6, BLE 5.4, and Zigbee/Thread board with 44 GPIO pins\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/07/weact-esp32-s31-core-board-a-compact-wifi-6-ble-5-4-and-zigbee-thread-board-with-44-gpio-pins/"
+    },
+    {
       "title": "ESP32-S3 watch-like development kit features 1.69-inch full color round e-paper display",
       "source": "CNX Software",
       "date": "2026-12-07",
@@ -64,6 +193,56 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "ESP32-S3 watch-like development kit features 1.69-inch full color round e-paper display\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/07/esp32-s3-watch-like-development-kit-features-1-69-inch-full-color-round-e-paper-display/"
+    },
+    {
+      "title": "Satyajit Sinha on the Smart Manufacturing Unpacked resource",
+      "source": "IoT Now",
+      "date": "2026-12-07",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "In this video, Satyajit Sinha discusses the opportunities connected technologies can bring to manufacturing and the GSMA’s Smart Manufacturing Unpacked resource. The interactive tool shows how sensors, connectivity and data … Continued The post Satyajit Sinha...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Satyajit Sinha on the Smart Manufacturing Unpacked resource\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/07/159650-satyajit-sinha-on-the-smart-manufacturing-unpacked-resource/"
+    },
+    {
+      "title": "Marc Einstein and Vijay Tailor explore the value of connected manufacturing",
+      "source": "IoT Now",
+      "date": "2026-12-07",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "In this video, Marc Einstein, Research Director at Counterpoint Research, and Vijay Tailor, Technical Manager, Manufacturing and Production at the GSMA, explore the GSMA’s interactive Smart Manufacturing Unpacked resource. The … Continued The post Marc...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Marc Einstein and Vijay Tailor explore the value of connected manufacturing\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/07/159653-marc-einstein-and-vijay-tailor-explore-the-value-of-connected-manufacturing/"
     },
     {
       "title": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile",
@@ -2454,193 +2633,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Thales and BR Captura share a joint perspective on SGP.32 IoT connectivity\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/11/16/159389-thales-br-captura-joint-perspective-sgp32-iot-connectivity/"
-    },
-    {
-      "title": "Up to 35% discount on KAMRUI AMD Ryzen and Intel Core mini PCs (Sponsored)",
-      "source": "CNX Software",
-      "date": "2026-11-16",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "KAMRUI is offering up to a 35% discount on three of its AMD Ryzen 5/7 and Intel Core mini PCs. Let’s check all three. KAMRUI E3B mini PC – AMD Ryzen 5 PRO 7640HS, 24GB LPDDR5, 512 GB SSD This model features a 6-core/12-thread AMD Ryzen 5 PRO 7640HS Zen 4...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Up to 35% discount on KAMRUI AMD Ryzen and Intel Core mini PCs (Sponsored)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/16/up-to-35-discount-on-kamrui-amd-ryzen-and-intel-core-mini-pcs/"
-    },
-    {
-      "title": "Radxa Linkr review – A compact IP KVM with HTTPS, 2FA authentication, and Tailscale support",
-      "source": "CNX Software",
-      "date": "2026-11-15",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "We had a first look at the Radxa Linkr IP KVM in the first part of the review, checking out the specifications, the hardware design, and overall features at the end of August. That was at the end of August, and I didn’t have time to test it before I went on a...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Radxa Linkr review – A compact IP KVM with HTTPS, 2FA authentication, and Tailscale support\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/15/radxa-linkr-review-a-compact-ip-kvm-with-https-2fa-authentication-and-tailscale-support/"
-    },
-    {
-      "title": "Desktop operating systems for ESP32-P4-based “PCs” – Meet Sylphide OS and Bare Metal, Do Stuff (BMDS)",
-      "source": "CNX Software",
-      "date": "2026-11-14",
-      "product": "BLE Module",
-      "score": 94,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "We’ve recently written about the P4 Launcher project that offers a desktop PC-like and/or retro-gaming experience to ESP32-P4 boards with applications stored on a microSD card and loaded into PSRAM when they run. However, I’ve recently been tipped about two...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Desktop operating systems for ESP32-P4-based “PCs” – Meet Sylphide OS and Bare Metal, Do Stuff (BMDS)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/14/desktop-operating-systems-for-esp32-p4-based-pcs-meet-sylphide-os-and-bare-metal-do-stuff-bmds/"
-    },
-    {
-      "title": "Vantron unveils i.MX 952 SMARC system-on-module for Edge AI Vision and Industrial HMI at Electronica 2026",
-      "source": "CNX Software",
-      "date": "2026-11-13",
-      "product": "BLE Module",
-      "score": 98,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Vantron has introduced the VT-SBC-SMARC-IMX952, an 82 × 50 mm SMARC 2.1 system-on-module (SoM) built around NXP’s i.MX 952 processor with two or four Arm Cortex-A55 cores, a Mali-G310 GPU, and a 2 TOPS eIQ Neutron NPU. The module is designed for industrial...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Vantron unveils i.MX 952 SMARC system-on-module for Edge AI Vision and Industrial HMI at Electronica 2026\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/13/vantron-i-mx-952-smarc-system-on-module-for-edge-ai-vision-and-industrial-hmi/"
-    },
-    {
-      "title": "Home Assistant-compatible ESP32 4-channel PWM fan controller is designed for server racks and NAS systems",
-      "source": "CNX Software",
-      "date": "2026-11-13",
-      "product": "Radar Sensor",
-      "score": 97,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "Radar",
-        "Presence Detection",
-        "Smart Sensing"
-      ],
-      "value": "Useful for turning current industry news into content about privacy-friendly sensing, elderly care, smart bathrooms, security, and presence detection.",
-      "summary": "Designed by CoolMaker Lab in China, the ESP32 4-channel PWM fan controller is an open-source, Home Assistant-compatible board for managing cooling in server racks, NAS systems, network cabinets, and other DIY enclosures. It can independently control up to...",
-      "hook": "Not every sensing solution needs a camera.",
-      "post": "Home Assistant-compatible ESP32 4-channel PWM fan controller is designed for server racks and NAS systems\n\nThis is a useful signal for IoT brands and product teams watching Radar Sensor opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/13/home-assistant-compatible-esp32-4-channel-pwm-fan-controller-is-designed-for-server-racks-and-nas-systems/"
-    },
-    {
-      "title": "Revopoint Black Friday Sale Is Here — Save Up to 50% on 3D Scanners! (Sponsored)",
-      "source": "CNX Software",
-      "date": "2026-11-13",
-      "product": "BLE Module",
-      "score": 85,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Revopoint’s Black Friday Sale is here, bringing major savings across its lineup of portable and industrial 3D scanners, accessories, and software. Whether you’re a 3D printing enthusiast, maker, designer, or industrial professional, this is a great...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Revopoint Black Friday Sale Is Here — Save Up to 50% on 3D Scanners! (Sponsored)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/13/revopoint-black-friday-sale-is-here-save-up-to-50-on-3d-scanners/"
-    },
-    {
-      "title": "Tektronix 1 Series low-cost DPO oscilloscopes support AI-assisted control, start at just $450",
-      "source": "CNX Software",
-      "date": "2026-11-13",
-      "product": "ESP32 Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "Tektronix is better known for its high-end and pricey oscilloscopes, but has now introduced the 1 Series DPO, a line of low-cost digital phosphor oscilloscopes starting at just $450, with optional AI-assisted control through the new Tek Intelligence...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "Tektronix 1 Series low-cost DPO oscilloscopes support AI-assisted control, start at just $450\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/13/tektronix-1-series-low-cost-dpo-oscilloscopes-support-ai-assisted-control-start-at-just-450/"
     }
   ]
 }
