@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:48:05.547Z",
+  "generatedAt": "2026-12-09T12:37:37.967Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,86 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "SECO SOM-SMARC-Dragonwing-IQ8 – A SMARC 2.2-compliant Qualcomm QCS8275 system-on-module",
+      "source": "CNX Software",
+      "date": "2026-12-09",
+      "product": "BLE Module",
+      "score": 98,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "SECO SOM-SMARC-Dragonwing-IQ8 is a SMARC 2.2 system-on-module powered by the 40 TOPS Qualcomm Dragonwing QCS8275 octa-core Arm Cortex-A78/A55 Edge AI SoC found in the Arduino VENTUNO Q SBC. The SMARC module features up to 32 GB of LPDDR5(x) memory, up to 1 TB...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "SECO SOM-SMARC-Dragonwing-IQ8 – A SMARC 2.2-compliant Qualcomm QCS8275 system-on-module\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/09/seco-som-smarc-dragonwing-iq8-a-smarc-2-2-compliant-qualcomm-qcs8275-system-on-module/"
+    },
+    {
+      "title": "Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW",
+      "source": "CNX Software",
+      "date": "2026-12-09",
+      "product": "ESP32 Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "Raspberry Pi has released a preview of suspend-to-RAM for the Raspberry Pi 5, Raspberry Pi Compute Module 5 (CM5), Raspberry Pi 500, and Raspberry Pi 500+ running Raspberry Pi OS, basically all devices with BCM2712 chips. The new low-power (sleep) mode...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/09/raspberry-pi-5-suspend-to-ram-support-lowers-power-consumption-to-230mw/"
+    },
+    {
+      "title": "New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem",
+      "source": "IoT Now",
+      "date": "2026-12-09",
+      "product": "LoRa Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "LoRa",
+        "LPWAN",
+        "Smart City"
+      ],
+      "value": "Useful for turning current industry news into content about smart city, utility metering, asset tracking, and low-power wide-area IoT scenarios.",
+      "summary": "The LoRa Alliance launches its LoRaWAN Gateway Certification Program, giving manufacturers independently verified RF performance data to build trust. The post New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem...",
+      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
+      "post": "New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/09/159733-lorawan-gateway-certification-programme-lora-alliance/"
+    },
     {
       "title": "Qualcomm IPQ9670 or IPQ5210 embedded networking boards target Wi-Fi 8 applications, feature 10GbE and 2.5GbE RJ45 ports",
       "source": "CNX Software",
@@ -81,6 +161,31 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/08/hisilicon-hi3403v100-4k-ai-vision-soc-offers-cortex-a55-cores-10-4-tops-of-ai-performance-motor-control-block/"
+    },
+    {
+      "title": "Zoomi selects Soracom to power the Zoomitag Smart Pet GPS Tracker",
+      "source": "IoT Now",
+      "date": "2026-12-08",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Zoomi selects Soracom's multi-network cellular connectivity for its Zoomitag smart pet GPS tracker, cutting data payloads by 80–90% for more frequent updates. The post Zoomi selects Soracom to power the Zoomitag Smart Pet GPS Tracker appeared first on IoT Now...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Zoomi selects Soracom to power the Zoomitag Smart Pet GPS Tracker\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/08/159688-zoomi-soracom-zoomitag-smart-pet-gps-tracker/"
     },
     {
       "title": "Purism Librem 5 v2 RISC-V Linux smartphone features RVA23-compliant SpacemiT K3 SoC (Crowdfunding)",
@@ -243,6 +348,31 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Marc Einstein and Vijay Tailor explore the value of connected manufacturing\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/07/159653-marc-einstein-and-vijay-tailor-explore-the-value-of-connected-manufacturing/"
+    },
+    {
+      "title": "Physical AI in Smart Mobility: From the Cloud to Physical Intelligence",
+      "source": "IoT Now",
+      "date": "2026-12-07",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Autonomous buses, inspection drones, warehouse robots and connected vehicles need AI that can perceive, decide and act in the physical world, often without waiting on a round trip to a … Continued The post Physical AI in Smart Mobility: From the Cloud to...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Physical AI in Smart Mobility: From the Cloud to Physical Intelligence\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/07/159663-physical-ai-in-smart-mobility-from-the-cloud-to-physical-intelligence/"
     },
     {
       "title": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile",
@@ -2504,135 +2634,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "$69 Home Assistant Connect AUX-2 controller offers PoE, audio streaming, RS-232 control, Bluetooth proxy, and more\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/11/16/69-home-assistant-connect-aux-2-offers-poe-audio-streaming-rs-232-control-bluetooth-proxy/"
-    },
-    {
-      "title": "AAEON BOXER-8741AI industrial Edge AI box PC NVIDIA Jetson Thor T5000 with dual 10GbE and four 5GbE LAN",
-      "source": "CNX Software",
-      "date": "2026-11-16",
-      "product": "BLE Module",
-      "score": 93,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "AAEON BOXER-8741AI is an industrial edge AI box PC built around the NVIDIA Jetson Thor T5000 module, delivering up to 2070 FP4 TFLOPS (sparse) of AI performance and featuring 128GB LPDDR5X memory. Designed for humanoid robotics, autonomous mobile robots...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "AAEON BOXER-8741AI industrial Edge AI box PC NVIDIA Jetson Thor T5000 with dual 10GbE and four 5GbE LAN\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/16/aaeon-boxer-8741ai-industrial-edge-ai-box-pc-nvidia-jetson-thor-t5000-with-dual-10gbe-and-four-5gbe-lan/"
-    },
-    {
-      "title": "Why cellular IoT and eSIM are ready to scale across North America",
-      "source": "IoT Now",
-      "date": "2026-11-16",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Your pilot worked. Now imagine rolling it out across multiple networks, with devices that could stay in the field for a decade. What happens when coverage or carrier agreements change? … Continued The post Why cellular IoT and eSIM are ready to scale across...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Why cellular IoT and eSIM are ready to scale across North America\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/16/159365-why-cellular-iot-and-esim-are-ready-to-scale-across-north-america/"
-    },
-    {
-      "title": "GEEKOM A5 2027 Edition review – Part 2: A mid-range AMD Ryzen 7 7730U mini PC tested with Windows 11 Pro",
-      "source": "CNX Software",
-      "date": "2026-11-16",
-      "product": "ESP32 Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "We’ve checked out the GEEKOM A5 2027 Edition mini PC’s hardware with an unboxing and teardown in the first part of the review, and we’ve now had time to test the AMD Ryzen 7 7730U mini PC in detail with Windows 11 Pro. In this article, we will test features,...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "GEEKOM A5 2027 Edition review – Part 2: A mid-range AMD Ryzen 7 7730U mini PC tested with Windows 11 Pro\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/16/geekom-a5-2027-edition-review-part-2-a-mid-range-amd-ryzen-7-7730u-mini-pc-tested-with-windows-11-pro/"
-    },
-    {
-      "title": "Analyst Report: Automotive OEMs need operational visibility to turn connected vehicle data into action",
-      "source": "IoT Now",
-      "date": "2026-11-16",
-      "product": "BLE Module",
-      "score": 84,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "The connected car market is transforming rapidly. The competitive value within it is moving quickly toward the insight, control and security that sits on top of connectivity. Ibraheem Kasujee, Senior … Continued The post Analyst Report: Automotive OEMs need...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Analyst Report: Automotive OEMs need operational visibility to turn connected vehicle data into action\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/16/159378-analyst-report-automotive-oems-need-operational-visibility-to-turn-connected-vehicle-data-into-action/"
-    },
-    {
-      "title": "Thales and BR Captura share a joint perspective on SGP.32 IoT connectivity",
-      "source": "IoT Now",
-      "date": "2026-11-16",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Thales and BR Captura explore how SGP.32 remote profile management and orchestration can reshape IoT connectivity across Brazil and Latin America. The post Thales and BR Captura share a joint perspective on SGP.32 IoT connectivity appeared first on IoT Now...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Thales and BR Captura share a joint perspective on SGP.32 IoT connectivity\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/16/159389-thales-br-captura-joint-perspective-sgp32-iot-connectivity/"
     }
   ]
 }
