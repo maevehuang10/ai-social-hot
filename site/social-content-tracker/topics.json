@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:37:37.967Z",
+  "generatedAt": "2026-12-10T15:17:07.202Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,113 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "Dragon Labs CR-8 8-channel coherent SDR supports up to 8 MHz per channel, 25 MHz to 1750 MHz tuning range (Crowdfunding)",
+      "source": "CNX Software",
+      "date": "2026-12-10",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Dragon Labs CR-8 is an affordable, 8-channel coherent SDR receiver that supports 8 MHz per channel and can tune from 25 MHz to 1750 MHz. The CR-8 was designed by Alexandre Rouma, the developer of the popular SDR++ software. It uses a Lattice ECP5 FPGA, a...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Dragon Labs CR-8 8-channel coherent SDR supports up to 8 MHz per channel, 25 MHz to 1750 MHz tuning range (Crowdfunding)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/10/dragon-labs-cr-8-8-channel-coherent-sdr-supports-up-to-8-mhz-per-channel-25-mhz-to-1750-mhz-tuning-range/"
+    },
+    {
+      "title": "Viasat awarded up to $2.6 billion Equatys prime technology contract",
+      "source": "IoT Now",
+      "date": "2026-12-10",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Viasat is awarded an up to $2.6bn prime technology contract to build Equatys' 160-satellite LEO constellation for global direct-to-device and MSS services. The post Viasat awarded up to $2.6 billion Equatys prime technology contract appeared first on IoT Now...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Viasat awarded up to $2.6 billion Equatys prime technology contract\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/10/159746-viasat-equatys-prime-technology-contract-2-6-billion/"
+    },
+    {
+      "title": "Jetway F35-TWL3 – A 3.5-inch Intel N150 SBC for industrial control, factory automation, and digital signage",
+      "source": "CNX Software",
+      "date": "2026-12-10",
+      "product": "Cellular IoT Module",
+      "score": 85,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "NB-IoT",
+        "Cat.1",
+        "Cellular IoT"
+      ],
+      "value": "Useful for turning current industry news into content about remote monitoring, logistics, global coverage, and wide-area connected devices.",
+      "summary": "Jetway F35-TWL3 3.5-inch SBC is powered by a quad-core Intel N150 Twin Lake SoC and targets industrial control, factory automation, and digital signage applications. It supports up to 32GB of DDR5 SO-DIMM memory, NVMe and/or SATA storage, and features HDMI,...",
+      "hook": "Wide-area IoT starts with the right connectivity choice.",
+      "post": "Jetway F35-TWL3 – A 3.5-inch Intel N150 SBC for industrial control, factory automation, and digital signage\n\nThis is a useful signal for IoT brands and product teams watching Cellular IoT Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/10/jetway-f35-twl3-a-3-5-inch-intel-n150-sbc-for-industrial-control-factory-automation-and-digital-signage/"
+    },
+    {
+      "title": "Orange Pi AIFLY Hi3403V100 AI Vision SBC targets drones, robots, battery-powered camera applications",
+      "source": "CNX Software",
+      "date": "2026-12-10",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Orange Pi AI FLY is a single board computer (SBC) powered by a HiSilicon Hi3403V100 SoC delivering up to 10.4 TOPS of AI performance, and mostly made for drones, robots, and other battery-powered smart camera applications. The board comes with up to 8GB of...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Orange Pi AIFLY Hi3403V100 AI Vision SBC targets drones, robots, battery-powered camera applications\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/10/orange-pi-aifly-hi3403v100-ai-vision-sbc-targets-drones-robots-battery-powered-camera-applications/"
+    },
     {
       "title": "SECO SOM-SMARC-Dragonwing-IQ8 – A SMARC 2.2-compliant Qualcomm QCS8275 system-on-module",
       "source": "CNX Software",
@@ -86,6 +193,60 @@
       "hook": "Some IoT projects need years of battery life, not more bandwidth.",
       "post": "New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/09/159733-lorawan-gateway-certification-programme-lora-alliance/"
+    },
+    {
+      "title": "Elecrow ThinkNode M8 – An nRF52840 LoRa/Meshtastic smartwatch with a 1.54-inch E-Ink display and GPS",
+      "source": "CNX Software",
+      "date": "2026-12-09",
+      "product": "LoRa Module",
+      "score": 93,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "LoRa",
+        "LPWAN",
+        "Smart City"
+      ],
+      "value": "Useful for turning current industry news into content about smart city, utility metering, asset tracking, and low-power wide-area IoT scenarios.",
+      "summary": "Elecrow has introduced the ThinkNode M8, an nRF52840-based Meshtastic smartwatch with a 1.54-inch E-Ink display, a Semtech SX1262 LoRa transceiver, built-in GPS, and a 900mAh rechargeable battery. The wearable device is designed for off-grid messaging,...",
+      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
+      "post": "Elecrow ThinkNode M8 – An nRF52840 LoRa/Meshtastic smartwatch with a 1.54-inch E-Ink display and GPS\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps/"
+    },
+    {
+      "title": "Efinix Titanium Edge Ti125 FPGA development kit targets Vision and Edge AI applications",
+      "source": "CNX Software",
+      "date": "2026-12-09",
+      "product": "ESP32 Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "Efinix’s Titanium Edge Ti125 F225 development kit is designed to help developers evaluate and prototype FPGA-based embedded vision and edge AI applications. Based on the new Titanium Ti125 FPGA introduced last July, the kit features two high-speed MIPI...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "Efinix Titanium Edge Ti125 FPGA development kit targets Vision and Edge AI applications\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/09/efinix-titanium-edge-ti125-fpga-development-kit-targets-vision-and-edge-ai-applications/"
     },
     {
       "title": "Qualcomm IPQ9670 or IPQ5210 embedded networking boards target Wi-Fi 8 applications, feature 10GbE and 2.5GbE RJ45 ports",
@@ -2476,164 +2637,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Rockchip RK3668 switches to Cortex-A725 and Cortex-A520 cores, engineering samples planned for Q1 2027\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/11/17/rockchip-rk3668-switches-to-cortex-a725-and-cortex-a520-cores-engineering-samples-planned-for-q1-2027/"
-    },
-    {
-      "title": "750 MHz GigaDevice GD32H7 Cortex-M7 MCU family gets up to 9.5MB Flash, EtherCAT for industrial applications",
-      "source": "CNX Software",
-      "date": "2026-11-17",
-      "product": "ESP32 Module",
-      "score": 93,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "GigaDevice adds new industrial parts to the GD32H7 series of Cortex-M7 MCUs, running at up to 750 MHz. The new lineup includes the GD32H77R for robotic joint control, GD32H78D/77D for industrial HMI applications, GD32H78E/77E for real-time motion control, and...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "750 MHz GigaDevice GD32H7 Cortex-M7 MCU family gets up to 9.5MB Flash, EtherCAT for industrial applications\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/17/750-mhz-gigadevice-gd32h7-cortex-m7-mcu-family-gets-up-to-9-5mb-flash-ethercat-for-industrial-applications/"
-    },
-    {
-      "title": "Forlinx OK8275AA-C – A Qualcomm QCS8275 industrial SBC with 12GB LPDDR5, 256GB UFS storage",
-      "source": "CNX Software",
-      "date": "2026-11-17",
-      "product": "Cellular IoT Module",
-      "score": 93,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "NB-IoT",
-        "Cat.1",
-        "Cellular IoT"
-      ],
-      "value": "Useful for turning current industry news into content about remote monitoring, logistics, global coverage, and wide-area connected devices.",
-      "summary": "Forlinx OK8275AA-C is an industrial-grade single board computer (SBC) based on the company’s FET8275AA-C SoM, powered by a Qualcomm Dragonwing QCS8275 SoC, delivering up to 40 TOPS for Edge AI workloads, and paired with 12GB LPDDR5 memory and 256GB UFS 3.1...",
-      "hook": "Wide-area IoT starts with the right connectivity choice.",
-      "post": "Forlinx OK8275AA-C – A Qualcomm QCS8275 industrial SBC with 12GB LPDDR5, 256GB UFS storage\n\nThis is a useful signal for IoT brands and product teams watching Cellular IoT Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/17/forlinx-ok8275aa-c-a-qualcomm-qcs8275-industrial-sbc-with-12gb-lpddr5-256gb-ufs-storage/"
-    },
-    {
-      "title": "Review of Seeed Studio 4.26″ Mono and 7.3″ Color e-paper Kit with OpenDisplay and Home Assistant",
-      "source": "CNX Software",
-      "date": "2026-11-17",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Seeed Studio sent us two e-paper kits preloaded with OpenDisplay open-source firmware for review: the OpenDisplay 4.26″ Mono Kit and OpenDisplay 7.3″ Color Kit, both powered by a Nordic nRF52840 low-power Bluetooth LE microcontroller. This review focuses on...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Review of Seeed Studio 4.26″ Mono and 7.3″ Color e-paper Kit with OpenDisplay and Home Assistant\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/17/review-seeed-studio-4-26-mono-and-7-3-color-e-paper-kit-with-opendisplay-and-home-assistant/"
-    },
-    {
-      "title": "Siemens combines Industrial AI and additive manufacturing for adaptive product development and production",
-      "source": "IoT Now",
-      "date": "2026-11-17",
-      "product": "BLE Module",
-      "score": 85,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Siemens connects agentic AI engineering with an adaptive additive manufacturing cell, creating an end-to-end Digital Thread from design to production. The post Siemens combines Industrial AI and additive manufacturing for adaptive product development and...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Siemens combines Industrial AI and additive manufacturing for adaptive product development and production\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/17/159412-siemens-industrial-ai-additive-manufacturing-adaptive-production/"
-    },
-    {
-      "title": "Solution Brief: Over-the-Air assurance – from campaign uncertainty to guaranteed outcomes",
-      "source": "IoT Now",
-      "date": "2026-11-17",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Over-the-Air updates are the lifeblood of the modern connected vehicle. However, these critical campaigns are often executed in a blind spot. OPEN PDF IN BROWSER Once a global OTA campaign … Continued The post Solution Brief: Over-the-Air assurance – from...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Solution Brief: Over-the-Air assurance – from campaign uncertainty to guaranteed outcomes\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/17/159431-solution-brief-over-the-air-assurance-from-campaign-uncertainty-to-guaranteed-outcomes/"
-    },
-    {
-      "title": "$69 Home Assistant Connect AUX-2 controller offers PoE, audio streaming, RS-232 control, Bluetooth proxy, and more",
-      "source": "CNX Software",
-      "date": "2026-11-16",
-      "product": "BLE Module",
-      "score": 98,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Nabu Casa has launched the Home Assistant Connect AUX-2, an ESP32-S3-based smart home controller that combines audio streaming, RS-232 serial control, Bluetooth LE proxy, and USB expansion for Z-Wave connectivity. It is designed for older audio systems, TVs,...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "$69 Home Assistant Connect AUX-2 controller offers PoE, audio streaming, RS-232 control, Bluetooth proxy, and more\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/16/69-home-assistant-connect-aux-2-offers-poe-audio-streaming-rs-232-control-bluetooth-proxy/"
     }
   ]
 }
