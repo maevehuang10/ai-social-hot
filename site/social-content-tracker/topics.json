@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:17:40.440Z",
+  "generatedAt": "2026-12-12T15:31:45.827Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,32 +7,6 @@
     "IoT Tech News"
   ],
   "topics": [
-    {
-      "title": "LoRaWAN solution content worth tracking",
-      "source": "RAKwireless",
-      "product": "LoRa Module",
-      "score": 95,
-      "formats": [
-        "LinkedIn Post",
-        "Carousel",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "LoRa",
-        "LoRaWAN",
-        "Gateway"
-      ],
-      "value": "Useful for explaining complete LoRaWAN solutions to B2B users, including modules, gateways, sensor nodes, and cloud workflows.",
-      "summary": "Track how LoRaWAN brands turn hardware into complete deployment stories.",
-      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
-      "post": "A strong LoRaWAN post should not only mention module specs. It should show the full deployment chain: sensor node, gateway, cloud, and the business problem it solves.",
-      "url": "https://www.linkedin.com/company/rakwireless/",
-      "date": "2026-12-12"
-    },
     {
       "title": "ESP32 developer ecosystem angle",
       "source": "Espressif Systems",
@@ -58,6 +32,32 @@
       "hook": "A small module can shape the whole connected product experience.",
       "post": "ESP32 content works best when it connects the module to a real device workflow: connectivity, control, UI, sensing, and deployment.",
       "url": "https://www.linkedin.com/company/espressif-systems",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "LoRaWAN solution content worth tracking",
+      "source": "RAKwireless",
+      "product": "LoRa Module",
+      "score": 95,
+      "formats": [
+        "LinkedIn Post",
+        "Carousel",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "LoRa",
+        "LoRaWAN",
+        "Gateway"
+      ],
+      "value": "Useful for explaining complete LoRaWAN solutions to B2B users, including modules, gateways, sensor nodes, and cloud workflows.",
+      "summary": "Track how LoRaWAN brands turn hardware into complete deployment stories.",
+      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
+      "post": "A strong LoRaWAN post should not only mention module specs. It should show the full deployment chain: sensor node, gateway, cloud, and the business problem it solves.",
+      "url": "https://www.linkedin.com/company/rakwireless/",
       "date": "2026-12-12"
     },
     {
@@ -140,6 +140,31 @@
       "url": "https://www.cnx-software.com/2026/12/11/2599-amd-spartan-ultrascale-fpga-scu200-evaluation-kit-targets-post-quantum-security-industrial-automation-medical-equipment-and-more/"
     },
     {
+      "title": "Flolive launches A Network Beyond: A new brand built for Physical AI",
+      "source": "IoT Now",
+      "date": "2026-12-11",
+      "product": "BLE Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Flolive launches A Network Beyond, a new brand and AI-ready website built around the shift from IoT devices that report to Physical AI machines that decide. The post Flolive launches A Network Beyond: A new brand built for Physical AI appeared first on IoT...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Flolive launches A Network Beyond: A new brand built for Physical AI\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/11/159756-flolive-a-network-beyond-physical-ai/"
+    },
+    {
       "title": "The “21.5-inch HMI All-in-One Touch Display” is made for the Raspberry Pi SBCs and Compute Modules",
       "source": "CNX Software",
       "date": "2026-12-11",
@@ -164,31 +189,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "The “21.5-inch HMI All-in-One Touch Display” is made for the Raspberry Pi SBCs and Compute Modules\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/11/the-21-5-inch-hmi-all-in-one-touch-display-is-made-for-the-raspberry-pi-sbcs-and-compute-modules/"
-    },
-    {
-      "title": "Flolive launches A Network Beyond: A new brand built for Physical AI",
-      "source": "IoT Now",
-      "date": "2026-12-11",
-      "product": "BLE Module",
-      "score": 94,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Flolive launches A Network Beyond, a new brand and AI-ready website built around the shift from IoT devices that report to Physical AI machines that decide. The post Flolive launches A Network Beyond: A new brand built for Physical AI appeared first on IoT...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Flolive launches A Network Beyond: A new brand built for Physical AI\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/11/159756-flolive-a-network-beyond-physical-ai/"
     },
     {
       "title": "M5Stack Stamp-S3 Mini module shrinks, yet adds 8MB PSRAM thanks to ESP32-S3-PICO-1-N8R8 system-in-package",
@@ -220,31 +220,6 @@
       "url": "https://www.cnx-software.com/2026/12/11/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package/"
     },
     {
-      "title": "Dragon Labs CR-8 8-channel coherent SDR supports up to 8 MHz per channel, 25 MHz to 1750 MHz tuning range (Crowdfunding)",
-      "source": "CNX Software",
-      "date": "2026-12-10",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Dragon Labs CR-8 is an affordable, 8-channel coherent SDR receiver that supports 8 MHz per channel and can tune from 25 MHz to 1750 MHz. The CR-8 was designed by Alexandre Rouma, the developer of the popular SDR++ software. It uses a Lattice ECP5 FPGA, a...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Dragon Labs CR-8 8-channel coherent SDR supports up to 8 MHz per channel, 25 MHz to 1750 MHz tuning range (Crowdfunding)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/10/dragon-labs-cr-8-8-channel-coherent-sdr-supports-up-to-8-mhz-per-channel-25-mhz-to-1750-mhz-tuning-range/"
-    },
-    {
       "title": "Viasat awarded up to $2.6 billion Equatys prime technology contract",
       "source": "IoT Now",
       "date": "2026-12-10",
@@ -268,6 +243,31 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Viasat awarded up to $2.6 billion Equatys prime technology contract\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/10/159746-viasat-equatys-prime-technology-contract-2-6-billion/"
+    },
+    {
+      "title": "Dragon Labs CR-8 8-channel coherent SDR supports up to 8 MHz per channel, 25 MHz to 1750 MHz tuning range (Crowdfunding)",
+      "source": "CNX Software",
+      "date": "2026-12-10",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Dragon Labs CR-8 is an affordable, 8-channel coherent SDR receiver that supports 8 MHz per channel and can tune from 25 MHz to 1750 MHz. The CR-8 was designed by Alexandre Rouma, the developer of the popular SDR++ software. It uses a Lattice ECP5 FPGA, a...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Dragon Labs CR-8 8-channel coherent SDR supports up to 8 MHz per channel, 25 MHz to 1750 MHz tuning range (Crowdfunding)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/10/dragon-labs-cr-8-8-channel-coherent-sdr-supports-up-to-8-mhz-per-channel-25-mhz-to-1750-mhz-tuning-range/"
     },
     {
       "title": "Jetway F35-TWL3 – A 3.5-inch Intel N150 SBC for industrial control, factory automation, and digital signage",
@@ -353,31 +353,6 @@
       "url": "https://www.cnx-software.com/2026/12/09/seco-som-smarc-dragonwing-iq8-a-smarc-2-2-compliant-qualcomm-qcs8275-system-on-module/"
     },
     {
-      "title": "Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW",
-      "source": "CNX Software",
-      "date": "2026-12-09",
-      "product": "ESP32 Module",
-      "score": 94,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "Raspberry Pi has released a preview of suspend-to-RAM for the Raspberry Pi 5, Raspberry Pi Compute Module 5 (CM5), Raspberry Pi 500, and Raspberry Pi 500+ running Raspberry Pi OS, basically all devices with BCM2712 chips. The new low-power (sleep) mode...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/09/raspberry-pi-5-suspend-to-ram-support-lowers-power-consumption-to-230mw/"
-    },
-    {
       "title": "New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem",
       "source": "IoT Now",
       "date": "2026-12-09",
@@ -405,6 +380,31 @@
       "hook": "Some IoT projects need years of battery life, not more bandwidth.",
       "post": "New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/09/159733-lorawan-gateway-certification-programme-lora-alliance/"
+    },
+    {
+      "title": "Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW",
+      "source": "CNX Software",
+      "date": "2026-12-09",
+      "product": "ESP32 Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "Raspberry Pi has released a preview of suspend-to-RAM for the Raspberry Pi 5, Raspberry Pi Compute Module 5 (CM5), Raspberry Pi 500, and Raspberry Pi 500+ running Raspberry Pi OS, basically all devices with BCM2712 chips. The new low-power (sleep) mode...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/09/raspberry-pi-5-suspend-to-ram-support-lowers-power-consumption-to-230mw/"
     },
     {
       "title": "Elecrow ThinkNode M8 – An nRF52840 LoRa/Meshtastic smartwatch with a 1.54-inch E-Ink display and GPS",
