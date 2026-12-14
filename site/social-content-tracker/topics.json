@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:21:15.217Z",
+  "generatedAt": "2026-12-14T15:30:59.186Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,136 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "Ronetix OSM v1.2 carrier board with LGA662 socket enables module switching without soldering",
+      "source": "CNX Software",
+      "date": "2026-12-14",
+      "product": "BLE Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Ronetix RNX-OSM-CARRIER v2.0 is a carrier board for Open Standard Modules (OSM v1.2) in sizes S, M, and L that features an LGA622 socket to easily switch between modules. OSM modules are designed to be soldered on a carrier board, but during development and...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Ronetix OSM v1.2 carrier board with LGA662 socket enables module switching without soldering\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/14/ronetix-osm-v1-2-carrier-board-with-lga662-socket-enables-module-switching-without-soldering/"
+    },
+    {
+      "title": "Quectel HSM110XC BLE 5.4 module cuts the size and operational costs of IoT devices",
+      "source": "IoT Now",
+      "date": "2026-12-14",
+      "product": "BLE Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Quectel launches the HSM110XC, a BLE 5.4 SiP module with 10 μA connected power draw that makes battery-powered IoT devices smaller and cheaper to run. The post Quectel HSM110XC BLE 5.4 module cuts the size and operational costs of IoT devices appeared first...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Quectel HSM110XC BLE 5.4 module cuts the size and operational costs of IoT devices\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/14/159766-quectel-hsm110xc-ble-5-4-sip-module/"
+    },
+    {
+      "title": "GeoShake T1 Pro earthquake monitoring sensor features a 4.5 Hz geophone, 32-bit ADC, WiFi 6, and PoE",
+      "source": "CNX Software",
+      "date": "2026-12-14",
+      "product": "BLE Module",
+      "score": 93,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "The GeoShake T1 Pro is an earthquake-monitoring and early-warning sensor with a 4.5 Hz vertical geophone, a 32-bit delta-sigma ADC, and a three-axis MEMS accelerometer. The specifications also list a dual-core RISC-V processor clocked up to 400 MHz (most...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "GeoShake T1 Pro earthquake monitoring sensor features a 4.5 Hz geophone, 32-bit ADC, WiFi 6, and PoE\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/14/geoshake-t1-pro-earthquake-monitoring-sensor-features-a-4-5-hz-geophone-32-bit-adc-wifi-6-and-poe/"
+    },
+    {
+      "title": "Pironman 5 Ultra – A Raspberry Pi 5 enclosure with built-in UPS, two M.2 PCIe sockets",
+      "source": "CNX Software",
+      "date": "2026-12-14",
+      "product": "BLE Module",
+      "score": 86,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "When I reviewed the Pironman 5 Pro MAX Raspberry Pi 5 enclosure, I was also sent a PiPower 5 UPS board. While the UPS solution worked, it wasn’t ideal because the board had to connect to the 40-pin GPIO connector, and both the batteries and UPS board were...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Pironman 5 Ultra – A Raspberry Pi 5 enclosure with built-in UPS, two M.2 PCIe sockets\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/14/pironman-5-ultra-a-raspberry-pi-5-enclosure-with-built-in-ups-two-m-2-pcie-sockets/"
+    },
+    {
+      "title": "VZMORE Early Christmas Deals: Save Big on the Flagship AX9 Max and Core Ultra 9 iX9 Max Mini PCs (Sponsored)",
+      "source": "CNX Software",
+      "date": "2026-12-14",
+      "product": "BLE Module",
+      "score": 86,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Mini PC manufacturer VZMORE has launched early Christmas 2026 deals for its AMD Ryzen AI 9 HX 470-powered AX9 Max and Intel Core Ultra 185H-powered iX9 Max mini computers, offering up to a 27% discount. VZMORE AX9 Max mini PC VZMORE AX9 Max specifications:...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "VZMORE Early Christmas Deals: Save Big on the Flagship AX9 Max and Core Ultra 9 iX9 Max Mini PCs (Sponsored)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/14/vzmore-early-christmas-deals-save-big-on-the-flagship-ax9-max-and-core-ultra-9-ix9-max-mini-pcs/"
+    },
     {
       "title": "Meta Muse Charm – A Snapdragon Wear Elite-powered pocket AI assistant with 5G RedCap cellular connectivity",
       "source": "CNX Software",
@@ -407,31 +537,6 @@
       "url": "https://www.cnx-software.com/2026/12/09/seco-som-smarc-dragonwing-iq8-a-smarc-2-2-compliant-qualcomm-qcs8275-system-on-module/"
     },
     {
-      "title": "Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW",
-      "source": "CNX Software",
-      "date": "2026-12-09",
-      "product": "ESP32 Module",
-      "score": 94,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "Raspberry Pi has released a preview of suspend-to-RAM for the Raspberry Pi 5, Raspberry Pi Compute Module 5 (CM5), Raspberry Pi 500, and Raspberry Pi 500+ running Raspberry Pi OS, basically all devices with BCM2712 chips. The new low-power (sleep) mode...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/09/raspberry-pi-5-suspend-to-ram-support-lowers-power-consumption-to-230mw/"
-    },
-    {
       "title": "New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem",
       "source": "IoT Now",
       "date": "2026-12-09",
@@ -459,6 +564,31 @@
       "hook": "Some IoT projects need years of battery life, not more bandwidth.",
       "post": "New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/09/159733-lorawan-gateway-certification-programme-lora-alliance/"
+    },
+    {
+      "title": "Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW",
+      "source": "CNX Software",
+      "date": "2026-12-09",
+      "product": "ESP32 Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "Raspberry Pi has released a preview of suspend-to-RAM for the Raspberry Pi 5, Raspberry Pi Compute Module 5 (CM5), Raspberry Pi 500, and Raspberry Pi 500+ running Raspberry Pi OS, basically all devices with BCM2712 chips. The new low-power (sleep) mode...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/09/raspberry-pi-5-suspend-to-ram-support-lowers-power-consumption-to-230mw/"
     },
     {
       "title": "Elecrow ThinkNode M8 – An nRF52840 LoRa/Meshtastic smartwatch with a 1.54-inch E-Ink display and GPS",
@@ -2511,135 +2641,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "SwitchBot Hub 4 Smart Home controller supports Matter 1.3, Hello Kata voice control, over 101,000 infrared devices\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/11/19/switchbot-hub-4-smart-home-controller-supports-matter-1-3-hello-kata-voice-control-over-101000-infrared-devices/"
-    },
-    {
-      "title": "Waveshare ESP32-S31-Touch-LCD-4.3C – An ESP32-S31 4.3-inch display devkit with optional DIN rail case",
-      "source": "CNX Software",
-      "date": "2026-11-19",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Last month we wrote about VIEWE’s ESP32-S31 4.3-inch touch display, but there’s now another option, namely the Waveshare ESP32-S31-Touch-LCD-4.3C development kit. Both models are similar, with an ESP32-S31 module equipped with 16MB flash and 16MB PSRAM, a...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Waveshare ESP32-S31-Touch-LCD-4.3C – An ESP32-S31 4.3-inch display devkit with optional DIN rail case\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/19/waveshare-esp32-s31-touch-lcd-4-3c-an-esp32-s31-4-3-inch-display-devkit-with-optional-din-rail-case/"
-    },
-    {
-      "title": "Moso Networks, SOLiD and CTS introduce managed CBRS for DAS",
-      "source": "IoT Now",
-      "date": "2026-11-19",
-      "product": "BLE Module",
-      "score": 86,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Moso Networks, SOLiD and CTS launch managed CBRS for DAS, letting enterprises run private wireless over existing in-building DAS infrastructure. The post Moso Networks, SOLiD and CTS introduce managed CBRS for DAS appeared first on IoT Now News - How to run...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Moso Networks, SOLiD and CTS introduce managed CBRS for DAS\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/19/159455-moso-networks-solid-cts-managed-cbrs-das-private-wireless/"
-    },
-    {
-      "title": "Beyond Cellular Boundaries: How Globalstar Keeps Critical Assets Connected",
-      "source": "IoT Now",
-      "date": "2026-11-19",
-      "product": "BLE Module",
-      "score": 85,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Every fleet has a point on the map where its assets go quiet. It might be a rural highway, a border crossing or a remote yard. OPEN PDF IN BROWSER … Continued The post Beyond Cellular Boundaries: How Globalstar Keeps Critical Assets Connected appeared first...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Beyond Cellular Boundaries: How Globalstar Keeps Critical Assets Connected\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/19/159401-beyond-cellular-boundaries-how-globalstar-keeps-critical-assets-connected/"
-    },
-    {
-      "title": "EINSTAR EZ GO: Your First AI-Powered Mobile 3D Scanner (Sponsored)",
-      "source": "CNX Software",
-      "date": "2026-11-19",
-      "product": "BLE Module",
-      "score": 85,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Start Here. Start Easy. For more than 20 years, SHINING 3D has been advancing high-precision 3D digitization, building deep technical expertise and a solid foundation in precision metrology. Through EINSTAR, this professional 3D technology has now entered a...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "EINSTAR EZ GO: Your First AI-Powered Mobile 3D Scanner (Sponsored)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/19/einstar-ez-go-your-first-ai-powered-mobile-3d-scanner/"
-    },
-    {
-      "title": "Escaping the red ocean of enterprise IoT connectivity",
-      "source": "IoT Now",
-      "date": "2026-11-19",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Phil Todd examines the enterprise IoT commodity trap and a portfolio strategy combining connectivity scale with higher-value, industry-specific services. The post Escaping the red ocean of enterprise IoT connectivity appeared first on IoT Now News - How to...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Escaping the red ocean of enterprise IoT connectivity\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/19/159220-escaping-the-red-ocean-of-enterprise-iot-connectivity/"
     }
   ]
 }
