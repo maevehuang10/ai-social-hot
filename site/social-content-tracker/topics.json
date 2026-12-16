@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:13:47.690Z",
+  "generatedAt": "2026-12-16T12:16:45.723Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,32 +7,6 @@
     "IoT Tech News"
   ],
   "topics": [
-    {
-      "title": "LoRaWAN solution content worth tracking",
-      "source": "RAKwireless",
-      "product": "LoRa Module",
-      "score": 95,
-      "formats": [
-        "LinkedIn Post",
-        "Carousel",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "LoRa",
-        "LoRaWAN",
-        "Gateway"
-      ],
-      "value": "Useful for explaining complete LoRaWAN solutions to B2B users, including modules, gateways, sensor nodes, and cloud workflows.",
-      "summary": "Track how LoRaWAN brands turn hardware into complete deployment stories.",
-      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
-      "post": "A strong LoRaWAN post should not only mention module specs. It should show the full deployment chain: sensor node, gateway, cloud, and the business problem it solves.",
-      "url": "https://www.linkedin.com/company/rakwireless/",
-      "date": "2026-12-16"
-    },
     {
       "title": "ESP32 developer ecosystem angle",
       "source": "Espressif Systems",
@@ -58,6 +32,32 @@
       "hook": "A small module can shape the whole connected product experience.",
       "post": "ESP32 content works best when it connects the module to a real device workflow: connectivity, control, UI, sensing, and deployment.",
       "url": "https://www.linkedin.com/company/espressif-systems",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "LoRaWAN solution content worth tracking",
+      "source": "RAKwireless",
+      "product": "LoRa Module",
+      "score": 95,
+      "formats": [
+        "LinkedIn Post",
+        "Carousel",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "LoRa",
+        "LoRaWAN",
+        "Gateway"
+      ],
+      "value": "Useful for explaining complete LoRaWAN solutions to B2B users, including modules, gateways, sensor nodes, and cloud workflows.",
+      "summary": "Track how LoRaWAN brands turn hardware into complete deployment stories.",
+      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
+      "post": "A strong LoRaWAN post should not only mention module specs. It should show the full deployment chain: sensor node, gateway, cloud, and the business problem it solves.",
+      "url": "https://www.linkedin.com/company/rakwireless/",
       "date": "2026-12-16"
     },
     {
@@ -87,6 +87,31 @@
       "date": "2026-12-16"
     },
     {
+      "title": "OnLogic fanless Wildcat Lake hardware: Helix HX430 industrial PC, Tacton TC300 panel PC",
+      "source": "CNX Software",
+      "date": "2026-12-16",
+      "product": "BLE Module",
+      "score": 93,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "OnLogic has introduced the Helix HX430 fanless industrial PC and the Tacton TC300 fanless all-in-one industrial panel PC, both of which are built around Intel Core Series 3 “Wildcat Lake” processors and can be configured with the penta-core Core 3 304 up to...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "OnLogic fanless Wildcat Lake hardware: Helix HX430 industrial PC, Tacton TC300 panel PC\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/16/onlogic-fanless-wildcat-lake-hardware-helix-hx430-industrial-pc-tacton-tc300-panel-pc/"
+    },
+    {
       "title": "Radar sensing for privacy-friendly presence detection",
       "source": "Industry Sensing",
       "product": "Radar Sensor",
@@ -113,6 +138,88 @@
       "post": "Radar sensing can be explained through practical spaces: bathroom, bedroom, entryway, or care facility. Start with the pain point, then explain why camera-free sensing matters.",
       "url": "",
       "date": "2026-12-16"
+    },
+    {
+      "title": "RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module)",
+      "source": "CNX Software",
+      "date": "2026-12-16",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "ESP-NOW is a proprietary, low-power protocol developed by Espressif Systems that supports unicast (P2P) and broadcast communication over the Wi-Fi radio of ESP32 and ESP8266 wireless microcontrollers. However, chrmlinux found that because it relies on the...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/"
+    },
+    {
+      "title": "Smart Manufacturing, Physical AI and Connectivity: Matt Hatton in Conversation with Jo Gilbert",
+      "source": "IoT Now",
+      "date": "2026-12-16",
+      "product": "BLE Module",
+      "score": 85,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "How can manufacturers choose the right connectivity to support their smart factory ambitions? In this conversation, Matt Hatton, Founding Partner of Transforma Insights, speaks with Jo Gilbert, Technical Director and … Continued The post Smart Manufacturing,...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Smart Manufacturing, Physical AI and Connectivity: Matt Hatton in Conversation with Jo Gilbert\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/16/159827-smart-manufacturing-physical-ai-and-connectivity-matt-hatton-in-conversation-with-jo-gilbert/"
+    },
+    {
+      "title": "POND IoT introduces SGP.32 support, bringing greater freedom and control to global IoT deployments",
+      "source": "IoT Now",
+      "date": "2026-12-16",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "POND IoT adds GSMA SGP.32 support, letting businesses remotely add, switch and manage eSIM profiles across 900+ carrier networks for global IoT deployments. The post POND IoT introduces SGP.32 support, bringing greater freedom and control to global IoT...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "POND IoT introduces SGP.32 support, bringing greater freedom and control to global IoT deployments\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/16/159846-pond-iot-sgp32-support-global-iot-deployments/"
     },
     {
       "title": "Sonocotta HiFi-ESP32-Input audio capture board turns analog audio input into a network stream for Home Assistant’s Sendspin",
@@ -374,6 +481,31 @@
       "url": "https://iot-now.com/2026/12/14/159787-physical-ai-is-the-next-wave-of-iot-now-the-network-is-part-of-the-machine/"
     },
     {
+      "title": "Non-Terrestrial Networks (NTN): the new enabler for narrowband IoT",
+      "source": "IoT Now",
+      "date": "2026-12-14",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "At the end of 2025, only 0.3% of public network IoT connections ran over satellite. OPEN PDF IN BROWSER The demand was there. Satellite stayed niche because of cost and … Continued The post Non-Terrestrial Networks (NTN): the new enabler for narrowband IoT...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Non-Terrestrial Networks (NTN): the new enabler for narrowband IoT\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/14/159768-non-terrestrial-networks-ntn-the-new-enabler-for-narrowband-iot/"
+    },
+    {
       "title": "Meta Muse Charm – A Snapdragon Wear Elite-powered pocket AI assistant with 5G RedCap cellular connectivity",
       "source": "CNX Software",
       "date": "2026-12-13",
@@ -453,6 +585,31 @@
       "url": "https://www.cnx-software.com/2026/12/11/2599-amd-spartan-ultrascale-fpga-scu200-evaluation-kit-targets-post-quantum-security-industrial-automation-medical-equipment-and-more/"
     },
     {
+      "title": "Flolive launches A Network Beyond: A new brand built for Physical AI",
+      "source": "IoT Now",
+      "date": "2026-12-11",
+      "product": "BLE Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Flolive launches A Network Beyond, a new brand and AI-ready website built around the shift from IoT devices that report to Physical AI machines that decide. The post Flolive launches A Network Beyond: A new brand built for Physical AI appeared first on IoT...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Flolive launches A Network Beyond: A new brand built for Physical AI\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/11/159756-flolive-a-network-beyond-physical-ai/"
+    },
+    {
       "title": "The “21.5-inch HMI All-in-One Touch Display” is made for the Raspberry Pi SBCs and Compute Modules",
       "source": "CNX Software",
       "date": "2026-12-11",
@@ -477,31 +634,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "The “21.5-inch HMI All-in-One Touch Display” is made for the Raspberry Pi SBCs and Compute Modules\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/11/the-21-5-inch-hmi-all-in-one-touch-display-is-made-for-the-raspberry-pi-sbcs-and-compute-modules/"
-    },
-    {
-      "title": "Flolive launches A Network Beyond: A new brand built for Physical AI",
-      "source": "IoT Now",
-      "date": "2026-12-11",
-      "product": "BLE Module",
-      "score": 94,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Flolive launches A Network Beyond, a new brand and AI-ready website built around the shift from IoT devices that report to Physical AI machines that decide. The post Flolive launches A Network Beyond: A new brand built for Physical AI appeared first on IoT...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Flolive launches A Network Beyond: A new brand built for Physical AI\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/11/159756-flolive-a-network-beyond-physical-ai/"
     },
     {
       "title": "M5Stack Stamp-S3 Mini module shrinks, yet adds 8MB PSRAM thanks to ESP32-S3-PICO-1-N8R8 system-in-package",
@@ -2489,149 +2621,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "AMD EPYC Embedded 9006 Series embedded processors offer up to 256 Zen 6c cores, PCIe Gen 6, and CXL 3.1\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/11/23/amd-epyc-embedded-9006-series-embedded-processors-offer-up-to-256-zen-6c-cores-pcie-gen-6-and-cxl-3-1/"
-    },
-    {
-      "title": "VZMORE iX9 Max Mini PC Black Friday Deal: Now Only $797 (Sponsored)",
-      "source": "CNX Software",
-      "date": "2026-11-23",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "VZMORE has a Black Friday 2026 sale for the 16-core/22-thread Intel Core Ultra 185H-powered iX9 Max mini PC, which follows a similar promotion for the AMD Ryzen AI 9 HX 470-based AX9 Max mini PC earlier this month (still ongoing). The mini PC comes with 24 GB...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "VZMORE iX9 Max Mini PC Black Friday Deal: Now Only $797 (Sponsored)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/23/vzmore-ix9-max-mini-pc-black-friday-deal-now-only-797-sponsored/"
-    },
-    {
-      "title": "4-in-1 Raspberry Pi HAT combines RTL-SDR, LoRa, GPS, and RTC",
-      "source": "CNX Software",
-      "date": "2026-11-22",
-      "product": "LoRa Module",
-      "score": 94,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "LoRa",
-        "LPWAN",
-        "Smart City"
-      ],
-      "value": "Useful for turning current industry news into content about smart city, utility metering, asset tracking, and low-power wide-area IoT scenarios.",
-      "summary": "Guangzhou-based HackerGadgets has launched a 4-in-1 Raspberry Pi HAT that offers RTL-SDR and LoRa connectivity, GPS and Beidou/GLONASS GNSS, and a PCF85063A real-time clock (RTC). The SDR part is implemented through an RTL2832U+R860 combo supporting 100 kHz...",
-      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
-      "post": "4-in-1 Raspberry Pi HAT combines RTL-SDR, LoRa, GPS, and RTC\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/22/4-in-1-raspberry-pi-hat-combines-rtl-sdr-lora-gps-and-rtc/"
-    },
-    {
-      "title": "Timekettle LiveTalk review – Open-ear earbuds with real-time AI translation of videos, phone calls, face-to-face conversations",
-      "source": "CNX Software",
-      "date": "2026-11-21",
-      "product": "BLE Module",
-      "score": 90,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "We’ve received a review sample for the Timekettle LiveTalk, a pair of open-ear earbuds that supports real-time AI translation and AI-powered conversation summaries. It supports 53 languages and 107 accents, including 25 language pairs available offline. I’ll...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Timekettle LiveTalk review – Open-ear earbuds with real-time AI translation of videos, phone calls, face-to-face conversations\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/21/timekettle-livetalk-review-open-ear-earbuds-with-real-time-ai-translation-of-videos-phone-calls-face-to-face-conversations/"
-    },
-    {
-      "title": "Black Friday and Cyber Monday 2026 international deals and coupons",
-      "source": "CNX Software",
-      "date": "2026-11-20",
-      "product": "WiFi Module",
-      "score": 93,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "WiFi",
-        "Smart Home",
-        "Wireless Module"
-      ],
-      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
-      "summary": "As I do every year, I’ve gathered a list of relevant international deals for Black Friday and Cyber Monday 2026 since many CNX Software readers cannot benefit from promotions on Amazon’s Black Friday and Cyber Monday events starting today (November 20) and...",
-      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
-      "post": "Black Friday and Cyber Monday 2026 international deals and coupons\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/20/black-friday-and-cyber-monday-2026-international-deals-and-coupons/"
-    },
-    {
-      "title": "Timekettle LiveTalk review – Open-ear earbuds with real-time AI translation of videos, phone calls, face-to-face conversations",
-      "source": "CNX Software",
-      "date": "2026-11-20",
-      "product": "BLE Module",
-      "score": 90,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "We’ve received a review sample for the Timekettle LiveTalk, a pair of open-ear earbuds that supports real-time AI translation and AI-powered conversation summaries. It supports 53 languages and 107 accents, including 25 language pairs available offline. I’ll...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Timekettle LiveTalk review – Open-ear earbuds with real-time AI translation of videos, phone calls, face-to-face conversations\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/20/timekettle-livetalk-review-open-ear-earbuds-with-real-time-ai-translation-of-videos-phone-calls-face-to-face-conversations/"
     }
   ]
 }
