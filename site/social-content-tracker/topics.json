@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:08:17.492Z",
+  "generatedAt": "2026-12-18T06:28:08.928Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,110 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "$36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC",
+      "source": "CNX Software",
+      "date": "2026-12-18",
+      "product": "UWB Module",
+      "score": 98,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "UWB",
+        "RTLS",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about precise indoor positioning, factory tracking, logistics, and RTLS projects.",
+      "summary": "The Arduino UNO UWB shield adds Ultra-Wideband to the UNO Q board to enable indoor positioning more precisely than with Bluetooth and/or Wi-Fi scanning. Typical applications for UWB include hands-free access, indoor object tracking, anti-theft solutions, and...",
+      "hook": "When meter-level location is not enough, UWB becomes interesting.",
+      "post": "$36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC\n\nThis is a useful signal for IoT brands and product teams watching UWB Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/"
+    },
+    {
+      "title": "ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5",
+      "source": "CNX Software",
+      "date": "2026-12-17",
+      "product": "Cellular IoT Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "NB-IoT",
+        "Cat.1",
+        "Cellular IoT"
+      ],
+      "value": "Useful for turning current industry news into content about remote monitoring, logistics, global coverage, and wide-area connected devices.",
+      "summary": "Hardkernel ODROID-R1 SBC is based on a Realtek RTD1501 SoC with four Cortex-A78 cores clocked at up to 2.0/2.3 GHz, an Arm Mali-G310 V5 GPU, and a 4K VPU, and should outperform Raspberry Pi 5 and Rockchip RK3588 boards in most workloads. The board comes with...",
+      "hook": "Wide-area IoT starts with the right connectivity choice.",
+      "post": "ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5\n\nThis is a useful signal for IoT brands and product teams watching Cellular IoT Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/"
+    },
+    {
+      "title": "AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets",
+      "source": "CNX Software",
+      "date": "2026-12-17",
+      "product": "ESP32 Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "The AstroNav Nano from YoupSpace is a tiny open-source hardware flight computer and data logger for model rockets based on a Raspberry Pi RP2350A microcontroller, a TDK InvenSense ICM-45686 6-axis IMU, and a Bosch BMP581 barometric pressure sensor. Measuring...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/"
+    },
+    {
+      "title": "Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production",
+      "source": "IoT Now",
+      "date": "2026-12-17",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Nordic's nRF93M1 LTE Cat 1 bis and nRF91M1 LTE-M/NB-IoT smart modem modules enter mass production, pre-certified and ready for nRF Cloud and CRA readiness. The post Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production appeared first on IoT...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/17/159873-nordic-nrf93m1-nrf91m1-smart-modem-modules-mass-production/"
+    },
     {
       "title": "Using Bluetooth HDT for live video streaming",
       "source": "CNX Software",
@@ -282,6 +386,31 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Smart Manufacturing, Physical AI and Connectivity: Matt Hatton in Conversation with Jo Gilbert\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/16/159827-smart-manufacturing-physical-ai-and-connectivity-matt-hatton-in-conversation-with-jo-gilbert/"
+    },
+    {
+      "title": "Automated global IoT connectivity through eSIM",
+      "source": "IoT Now",
+      "date": "2026-12-16",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "How many versions of the same product are you running right now? OPEN PDF IN BROWSER For most enterprises scaling IoT across borders, the honest answer is “more than we’d … Continued The post Automated global IoT connectivity through eSIM appeared first on...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Automated global IoT connectivity through eSIM\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/16/159859-automated-global-iot-connectivity-through-esim/"
     },
     {
       "title": "POND IoT introduces SGP.32 support, bringing greater freedom and control to global IoT deployments",
@@ -2504,135 +2633,6 @@
       "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
       "post": "TinyWifiDongle Arduino library turns ESP32-S3 and Raspberry Pi Pico 2 W boards into USB WiFi adapters\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/11/24/tinywifidongle-arduino-library-turns-esp32-s3-and-raspberry-pi-pico-2-w-boards-into-usb-wifi-adapters/"
-    },
-    {
-      "title": "Beyond the Coverage Gap: Keeping Fleets Visible with Satellite IoT",
-      "source": "IoT Now",
-      "date": "2026-11-24",
-      "product": "BLE Module",
-      "score": 85,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "How Globalstar and Cooltrax are extending asset visibility beyond terrestrial networks What happens when a trailer, container or critical asset moves beyond reliable cellular coverage? For transport and logistics businesses, … Continued The post Beyond the...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Beyond the Coverage Gap: Keeping Fleets Visible with Satellite IoT\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/24/159490-beyond-the-coverage-gap-keeping-fleets-visible-with-satellite-iot/"
-    },
-    {
-      "title": "Arrow Electronics and SECO expand collaboration to accelerate industrial edge AI adoption",
-      "source": "IoT Now",
-      "date": "2026-11-24",
-      "product": "BLE Module",
-      "score": 85,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Arrow Electronics and SECO sign an MoU to accelerate industrial edge AI across EMEA and North America, with Arrow set to resell SECO’s Clea software. The post Arrow Electronics and SECO expand collaboration to accelerate industrial edge AI adoption appeared...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Arrow Electronics and SECO expand collaboration to accelerate industrial edge AI adoption\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/24/159479-arrow-electronics-seco-industrial-edge-ai-collaboration/"
-    },
-    {
-      "title": "Cellusys, Comfone, Mobileum, Orange Wholesale, Syniverse and Telna ranked #1 Champion roaming vendors by Kaleido Intelligence",
-      "source": "IoT Now",
-      "date": "2026-11-24",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Kaleido Intelligence names Cellusys, Comfone, Mobileum, Orange Wholesale, Syniverse and Telna as #1 Champion roaming vendors in its 2026-2027 Vendor Hub. The post Cellusys, Comfone, Mobileum, Orange Wholesale, Syniverse and Telna ranked #1 Champion roaming...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Cellusys, Comfone, Mobileum, Orange Wholesale, Syniverse and Telna ranked #1 Champion roaming vendors by Kaleido Intelligence\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/24/159484-kaleido-intelligence-champion-roaming-vendors-2026-2027/"
-    },
-    {
-      "title": "RetroLine pairs a rotary or touch-tone landline phone to your smartphone (Crowdfunding)",
-      "source": "CNX Software",
-      "date": "2026-11-24",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "RetroLine is a small USB-C-powered adapter with an RJ-11 phone jack that allows you to connect a retro rotary dial (pulse) and touch-tone (DTMF) phone and make or receive calls over Bluetooth through your smartphone. The company, Indigo Telephony, says it...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "RetroLine pairs a rotary or touch-tone landline phone to your smartphone (Crowdfunding)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/24/retroline-pairs-a-rotary-or-touch-tone-landline-phone-to-your-smartphone/"
-    },
-    {
-      "title": "Piccola CNC – An open-source hardware desktop milling machine with PCB auto-leveling and integrated CAM (Crowdfunding)",
-      "source": "CNX Software",
-      "date": "2026-11-23",
-      "product": "BLE Module",
-      "score": 94,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "InMachines Ingrassia GmbH has launched the Piccola CNC, an open-source hardware desktop CNC milling machine designed for PCB prototyping and machining wood, plastics, and soft metals such as aluminum, brass, and copper. Built in Germany, the machine features...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Piccola CNC – An open-source hardware desktop milling machine with PCB auto-leveling and integrated CAM (Crowdfunding)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/23/piccola-cnc-open-source-desktop-milling-machine-with-pcb-auto-leveling-and-integrated-cam/"
     }
   ]
 }
