@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:29:10.375Z",
+  "generatedAt": "2026-12-23T07:07:07.572Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,114 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "CMRX – An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers",
+      "source": "CNX Software",
+      "date": "2026-12-23",
+      "product": "ESP32 Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "CMRX is an open-source real-time operating system (RTOS) designed for 32-bit Arm Cortex-M and RISC-V microcontrollers without a Memory Management Unit (MMU). It uses a microkernel architecture and hardware-based memory protection through Arm’s Memory...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "CMRX – An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/"
+    },
+    {
+      "title": "FeatherS31[D] – An ESP32-S31 board in Adafruit Feather form factor",
+      "source": "CNX Software",
+      "date": "2026-12-23",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "UnexpectedMaker’s FeatherS31[D] is an ESP32-S31 development board in the Adafruit Feather form factor that supports 2.4GHz Wi-Fi 6, Bluetooth 5.4 Classic + LE, and 802.15.4 (Thread 1.4 and Zigbee 3.0) for IoT applications. The board features an ESP32-S31NRV16...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "FeatherS31[D] – An ESP32-S31 board in Adafruit Feather form factor\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/"
+    },
+    {
+      "title": "System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7",
+      "source": "CNX Software",
+      "date": "2026-12-22",
+      "product": "BLE Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "System76 has updated its Meerkat line with the MeerkatCore (meer11-c), a Linux mini PC with an Intel Core 3 304 “Wildcat Lake” penta-core processor. Compared to the previous-generation Meerkat, which required an optional expansion module for a second 2.5GbE...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/22/system76-meerkat-core-linux-mini-pc-gets-intel-core-3-304-wildcat-lake-processor-dual-2-5gbe-and-wifi-7/"
+    },
+    {
+      "title": "Silicon Labs and Antmicro enable virtual hardware to accelerate software development, network testing and AI agent workflows",
+      "source": "IoT Now",
+      "date": "2026-12-22",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Silicon Labs and Antmicro enable Virtual Hardware with Renode, letting developers and AI agents test firmware and wireless networks on simulated devices. The post Silicon Labs and Antmicro enable virtual hardware to accelerate software development, network...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Silicon Labs and Antmicro enable virtual hardware to accelerate software development, network testing and AI agent workflows\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/22/159871-silicon-labs-antmicro-virtual-hardware-renode/"
+    },
     {
       "title": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)",
       "source": "CNX Software",
@@ -31,6 +139,32 @@
       "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
       "post": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/22/snowx-snowpod-a-desktop-metal-3d-printer-with-a-200w-fiber-laser-and-30%ce%bcm-layer-thickness/"
+    },
+    {
+      "title": "When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5",
+      "source": "CNX Software",
+      "date": "2026-12-22",
+      "product": "WiFi Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "WiFi",
+        "Smart Home",
+        "Wireless Module"
+      ],
+      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
+      "summary": "You’d think the more cores you use, the better the performance, and for a single-thread workload, the number of cores wouldn’t matter because it would run on one core. One exception is heterogeneous processors (e.g., Arm DynamIQ, Intel P-Core/E-Cores), where...",
+      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
+      "post": "When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/"
     },
     {
       "title": "Linux 7.4 release – Main changes, Arm, RISC-V, and MIPS architectures",
@@ -388,6 +522,31 @@
       "url": "https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/"
     },
     {
+      "title": "Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production",
+      "source": "IoT Now",
+      "date": "2026-12-17",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Nordic's nRF93M1 LTE Cat 1 bis and nRF91M1 LTE-M/NB-IoT smart modem modules enter mass production, pre-certified and ready for nRF Cloud and CRA readiness. The post Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production appeared first on IoT...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/17/159873-nordic-nrf93m1-nrf91m1-smart-modem-modules-mass-production/"
+    },
+    {
       "title": "ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5",
       "source": "CNX Software",
       "date": "2026-12-17",
@@ -436,31 +595,6 @@
       "hook": "A small module can shape the whole connected product experience.",
       "post": "AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/"
-    },
-    {
-      "title": "Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production",
-      "source": "IoT Now",
-      "date": "2026-12-17",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Nordic's nRF93M1 LTE Cat 1 bis and nRF91M1 LTE-M/NB-IoT smart modem modules enter mass production, pre-certified and ready for nRF Cloud and CRA readiness. The post Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production appeared first on IoT...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/17/159873-nordic-nrf93m1-nrf91m1-smart-modem-modules-mass-production/"
     },
     {
       "title": "Using Bluetooth HDT for live video streaming",
@@ -2507,139 +2641,6 @@
       "hook": "A small module can shape the whole connected product experience.",
       "post": "ShiMetaPi Pico-G1 – A compact AI Vision Linux SBC powered by GOKE GK7206 4K camera SoC\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/11/27/shimetapi-pico-g1-a-compact-ai-vision-linux-sbc-powered-by-goke-gk7206-4k-camera-soc/"
-    },
-    {
-      "title": "usb-rea generates a Linux driver for your Windows-only USB gadget",
-      "source": "CNX Software",
-      "date": "2026-11-27",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "usb-rea is an MIT-licensed tool for people who own a USB gadget that only ships with a Windows program. It captures packets while you use the Windows app and generates a pyusb driver for Linux. Many years ago, I had to reverse-engineer a USB video capture...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "usb-rea generates a Linux driver for your Windows-only USB gadget\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/27/usb-rea-generates-a-linux-driver-for-your-windows-only-usb-gadget/"
-    },
-    {
-      "title": "Waveshare ESP32-S3-Touch-LCD-3.49 gets open-source retro firmware with clock, internet radio, games…",
-      "source": "CNX Software",
-      "date": "2026-11-27",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Phosphor is an open-source firmware for the Waveshare ESP32-S3-Touch-LCD-3.49 wide display (640×172) devkit that turns it into a retro desk gadget. The firmware implements a clock with alarm, weather, internet radio, timers, touchable pixel scenes, three...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Waveshare ESP32-S3-Touch-LCD-3.49 gets open-source retro firmware with clock, internet radio, games…\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/27/waveshare-esp32-s3-touch-lcd-3-49-gets-open-source-retro-firmware-with-clock-internet-radio-games/"
-    },
-    {
-      "title": "CamThink NeoEyes NE301 & NE302 Edge AI cameras get Wi-Fi HaLow connectivity for indoor and outdoor deployments (Sponsored)",
-      "source": "CNX Software",
-      "date": "2026-11-26",
-      "product": "BLE Module",
-      "score": 93,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "CamThink has updated its NE301 and NE302 Edge AI cameras with long-range Wi-Fi HaLow connectivity for remote monitoring, industrial machine vision, smart warehousing, smart agriculture, smart facilities, embedded vision development, and OEM integration. Both...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "CamThink NeoEyes NE301 & NE302 Edge AI cameras get Wi-Fi HaLow connectivity for indoor and outdoor deployments (Sponsored)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/26/camthink-neoeyes-ne301-ne302-edge-ai-cameras-get-wi-fi-halow-connectivity-for-indoor-and-outdoor-deployments/"
-    },
-    {
-      "title": "VZMORE iX9 Max review – Part 2: An Intel Core Ultra 9 185H Windows 11 mini PC tested with different power modes",
-      "source": "CNX Software",
-      "date": "2026-11-26",
-      "product": "ESP32 Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "When we checked out the hardware of the VZMORE iX9 Max mini PC with an unboxing and a teardown in this first part of the review, we noted that the Intel Core Ultra 9 185H mini PC’s motherboard was identical to the one found in the GEEKOM IT13 Max. So in the...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "VZMORE iX9 Max review – Part 2: An Intel Core Ultra 9 185H Windows 11 mini PC tested with different power modes\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/26/vzmore-ix9-max-review-part-2-an-intel-core-ultra-9-185h-windows-11-mini-pc-tested-with-different-power-modes/"
-    },
-    {
-      "title": "Banana Pi BPI-M2C SBC features UNISOC UIS7885 SoC with 5G cellular connectivity, 8 TOPS NPU",
-      "source": "CNX Software",
-      "date": "2026-11-26",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "I don’t think we’ve ever seen an SBC based on a UNISOC mobile chip, but the Banana Pi BPI-M2C offers exactly that, with a UIS7885 octa-core Arm Cortex-A76/A55 SoC featuring an 8 TOPS NPU and 5G cellular + GNSS connectivity. The SBC also comes with 4GB...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Banana Pi BPI-M2C SBC features UNISOC UIS7885 SoC with 5G cellular connectivity, 8 TOPS NPU\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/11/26/banana-pi-bpi-m2c-sbc-features-unisoc-uis7885-soc-with-5g-cellular-connectivity-8-tops-npu/"
     }
   ]
 }
