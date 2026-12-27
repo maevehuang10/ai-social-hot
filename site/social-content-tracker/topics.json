@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:10:44.507Z",
+  "generatedAt": "2026-12-27T07:02:47.291Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,31 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
+      "source": "CNX Software",
+      "date": "2026-12-27",
+      "product": "BLE Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Seeed Studio has just launched its cheapest XIAO board so far: the XIAO CH32X035. The one-dollar board features a 48 MHz WCH CH32X035 RISC-V microcontroller, 18 GPIOs, a native USB-C port, battery voltage monitoring, and a programmable RGB LED. It lacks...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/"
+    },
     {
       "title": "VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread",
       "source": "CNX Software",
@@ -2631,31 +2656,6 @@
       "hook": "Wide-area IoT starts with the right connectivity choice.",
       "post": "Radxa Dragon Q8B Review – A Qualcomm Snapdragon 8cx Gen 3 SBC tested with Armbian Ubuntu 26.04\n\nThis is a useful signal for IoT brands and product teams watching Cellular IoT Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/11/30/radxa-dragon-q8b-review-a-qualcomm-snapdragon-8cx-gen-3-sbc-tested-with-armbian-ubuntu-26-04/"
-    },
-    {
-      "title": "Milesight introduces HVAC control solutions for European building retrofits",
-      "source": "IoT Now",
-      "date": "2026-11-30",
-      "product": "BLE Module",
-      "score": 86,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Milesight launches HVAC controls for European building retrofits, covering radiators, boilers, split AC and VRF systems, with a webinar on 1st December. The post Milesight introduces HVAC control solutions for European building retrofits appeared first on IoT...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Milesight introduces HVAC control solutions for European building retrofits\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/30/159570-milesight-hvac-control-solutions-european-building-retrofits/"
     }
   ]
 }
