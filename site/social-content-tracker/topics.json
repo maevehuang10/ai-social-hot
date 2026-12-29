@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:58:10.453Z",
+  "generatedAt": "2026-12-29T08:10:50.093Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,110 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "$99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server)",
+      "source": "CNX Software",
+      "date": "2026-12-29",
+      "product": "BLE Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Near Field Supply’s Logic Boole 16 is a 16-channel USB 3.0 logic analyzer that offers an alternative to solutions like the Sipeed SLogic16U3 and the WeAct V2. It’s a pricier but still affordable USB 3.0 logic analyzer which adds a hardware trigger, ±25 V...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "$99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/"
+    },
+    {
+      "title": "Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485",
+      "source": "CNX Software",
+      "date": "2026-12-29",
+      "product": "BLE Module",
+      "score": 93,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Wireless-Tag WT32S31-86S is an 86-type Smart Home control panel based on the new Espressif ESP32-S31 MCU/MPU with a 3.95-inch 480×480 IPS capacitive touchscreen display, WiFi 6, Bluetooth 5.4 LE, and 100Mbps Ethernet with PoE support. The panel features a...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/"
+    },
+    {
+      "title": "Rockchip RK3588 gets additional open-source Windows 11 GPU & VPU drivers",
+      "source": "CNX Software",
+      "date": "2026-12-29",
+      "product": "ESP32 Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "Last month, we wrote about Windows 10/11 Arm on Rockchip RK3576 boards using open-source drivers. However, I can now see that both the GPU and VPU drivers from Jiaxing Hu (Ga Hing Woo) have been updated to support Rockchip RK3588 and RK3566, and you’ll find...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "Rockchip RK3588 gets additional open-source Windows 11 GPU & VPU drivers\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/"
+    },
+    {
+      "title": "Raytron Ranks No. 1 Worldwide in Microbolometer Shipments for the Second Consecutive Year (Sponsored)",
+      "source": "CNX Software",
+      "date": "2026-12-28",
+      "product": "BLE Module",
+      "score": 93,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Raytron Technology Co., Ltd. (Raytron) ranked first worldwide in microbolometer shipments for the second consecutive year, according to Yole Group’s Thermal Imaging and Sensing 2026 report. Yole Group estimates that Raytron shipped approximately 1.25 million...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Raytron Ranks No. 1 Worldwide in Microbolometer Shipments for the Second Consecutive Year (Sponsored)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/28/raytron-ranks-no-1-worldwide-in-microbolometer-shipments-for-the-second-consecutive-year/"
+    },
     {
       "title": "Ketibry transforms your smartphone into a mini laptop with a 64-key Bluetooth keyboard (Crowdfunding)",
       "source": "CNX Software",
@@ -37,6 +141,35 @@
       "url": "https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard/"
     },
     {
+      "title": "BIOSTAR BIWCL-IHT – An industrial-grade Wildcat Lake thin Mini-ITX motherboard with dual 2.5GbE, six COM ports",
+      "source": "CNX Software",
+      "date": "2026-12-28",
+      "product": "BLE Module",
+      "score": 85,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "We just wrote about the Congatec conga-PC300 Wildcat Lake pico-ITX SBC, but the Core Series 3 processors are now found in another form factor through the BIOSTAR BIWCL-IHT thin Mini-ITX industrial motherboard, offered with the entry-level Core 3 304...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "BIOSTAR BIWCL-IHT – An industrial-grade Wildcat Lake thin Mini-ITX motherboard with dual 2.5GbE, six COM ports\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/28/biostar-biwcl-iht-an-industrial-grade-wildcat-lake-thin-mini-itx-motherboard-with-dual-2-5gbe-six-com-ports/"
+    },
+    {
       "title": "Congatec conga-PC300 – A Pico-ITX Wildcat Lake SBC for industrial automation, HMI, and edge computing",
       "source": "CNX Software",
       "date": "2026-12-28",
@@ -60,6 +193,31 @@
       "hook": "A small module can shape the whole connected product experience.",
       "post": "Congatec conga-PC300 – A Pico-ITX Wildcat Lake SBC for industrial automation, HMI, and edge computing\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/"
+    },
+    {
+      "title": "Taoglas transforms AI antenna recommendation engine into conversational AI chatbot",
+      "source": "IoT Now",
+      "date": "2026-12-28",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Taoglas turns its AI Antenna Product Recommendation Engine into a conversational AI chatbot that answers product, datasheet and design questions in seconds. The post Taoglas transforms AI antenna recommendation engine into conversational AI chatbot appeared...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Taoglas transforms AI antenna recommendation engine into conversational AI chatbot\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/28/159877-taoglas-ai-antenna-recommendation-engine-conversational-ai-chatbot/"
     },
     {
       "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
@@ -248,31 +406,6 @@
       "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/"
     },
     {
-      "title": "CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance",
-      "source": "CNX Software",
-      "date": "2026-12-24",
-      "product": "ESP32 Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "Two separate projects have optimized LLM performance on the CIX P1 12-core Armv9 processor found in products such as the Orion O6/O6N boards, Orange Pi 6/6+ SBCs, and Minisforum MS-R1 mini PC. One of the projects also worked on the VPU and further improved...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/"
-    },
-    {
       "title": "Viasat selects Rocket Lab to provide satellite buses for Equatys constellation",
       "source": "IoT Now",
       "date": "2026-12-24",
@@ -296,6 +429,31 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Viasat selects Rocket Lab to provide satellite buses for Equatys constellation\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/24/159881-viasat-rocket-lab-satellite-buses-equatys-constellation/"
+    },
+    {
+      "title": "CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance",
+      "source": "CNX Software",
+      "date": "2026-12-24",
+      "product": "ESP32 Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "Two separate projects have optimized LLM performance on the CIX P1 12-core Armv9 processor found in products such as the Orion O6/O6N boards, Orange Pi 6/6+ SBCs, and Minisforum MS-R1 mini PC. One of the projects also worked on the VPU and further improved...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/"
     },
     {
       "title": "Creality Falcon T1C review – A dual laser (15W Diode + 5.5W IR) engraver with a high-speed galvo system",
@@ -2506,160 +2664,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "IoT Now Contract Win List – November 2026\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/02/159632-iot-now-contract-win-list-november-2026/"
-    },
-    {
-      "title": "SONOFF launches Pro CT (PRO-3PCT120) three-phase Wi-Fi power meter",
-      "source": "CNX Software",
-      "date": "2026-12-01",
-      "product": "WiFi Module",
-      "score": 98,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "WiFi",
-        "Smart Home",
-        "Wireless Module"
-      ],
-      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
-      "summary": "SONOFF has finally launched its first three-phase Wi-Fi smart power meter: the Pro CT (PRO-3PCT120), equipped with three 120A current transformers (CTs). That means people with a three-phase, four-wire installation can now use one device instead of three...",
-      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
-      "post": "SONOFF launches Pro CT (PRO-3PCT120) three-phase Wi-Fi power meter\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/01/sonoff-launches-pro-ct-pro-3pct120-three-phase-wi-fi-power-meter/"
-    },
-    {
-      "title": "Quectel and Canonical partner to accelerate IoT development",
-      "source": "IoT Now",
-      "date": "2026-12-01",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Quectel joins Canonical's ODM partner programme, offering optimised Ubuntu images and Ubuntu Pro on its smart modules for secure, CRA-ready IoT development. The post Quectel and Canonical partner to accelerate IoT development appeared first on IoT Now News -...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Quectel and Canonical partner to accelerate IoT development\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/01/159605-quectel-canonical-odm-partner-programme-ubuntu-iot/"
-    },
-    {
-      "title": "GEEKOM A5 2027 Edition review – Part 3: Ubuntu 26.04 on an AMD Ryzen 7 7730U mini PC",
-      "source": "CNX Software",
-      "date": "2026-12-01",
-      "product": "WiFi Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "WiFi",
-        "Smart Home",
-        "Wireless Module"
-      ],
-      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
-      "summary": "After checking out the GEEKOM A5 2027 Edition hardware with an unboxing and a teardown in the first part of the review, we tested the AMD Ryzen 7 7730U mini PC on Windows 11 in the second part. We’ve now had time to test it with Ubuntu 26.04, so we’ll report...",
-      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
-      "post": "GEEKOM A5 2027 Edition review – Part 3: Ubuntu 26.04 on an AMD Ryzen 7 7730U mini PC\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/01/geekom-a5-2027-edition-review-part-3-ubuntu-26-04-on-an-amd-ryzen-7-7730u-mini-pc/"
-    },
-    {
-      "title": "Geniatech APC3588-V2 Edge AI Box combines Rockchip RK3588 SoC and RK1828 LLM accelerator card",
-      "source": "CNX Software",
-      "date": "2026-12-01",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Geniatech APC3588-V2 is a Rockchip RK3588-powered “Edge AI computing box” also equipped with a Rockchip RK1828 accelerator card, delivering up to 20 TOPS of AI computing power for LLM workloads. The embedded system ships with up to 32GB DDR and 256GB eMMC...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Geniatech APC3588-V2 Edge AI Box combines Rockchip RK3588 SoC and RK1828 LLM accelerator card\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/01/geniatech-apc3588-v2-edge-ai-box-combines-rockchip-rk3588-soc-and-rk1828-llm-accelerator-card/"
-    },
-    {
-      "title": "An ODM is your ideal partner for EU CRA compliance",
-      "source": "IoT Now",
-      "date": "2026-12-01",
-      "product": "BLE Module",
-      "score": 84,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "If you sell connected products in the EU, another challenge has been added to your already-extensive go-to-market list. The EU Cyber Resilience Act (CRA) will change how you manage cybersecurity … Continued The post An ODM is your ideal partner for EU CRA...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "An ODM is your ideal partner for EU CRA compliance\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/01/159599-an-odm-is-your-ideal-partner-for-eu-cra-compliance/"
-    },
-    {
-      "title": "Podcast: Racing with Intelligence: Physical AI in Motorsport",
-      "source": "IoT Now",
-      "date": "2026-12-01",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Explore how motorsport is shaping physical AI, 5G connectivity and smart mobility with GSMA's Barbara Pareglio, Eric Ernst and host Jim Morrish. The post Podcast: Racing with Intelligence: Physical AI in Motorsport appeared first on IoT Now News - How to run...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Podcast: Racing with Intelligence: Physical AI in Motorsport\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/01/159144-motorsport-physical-ai-connectivity-smart-mobility-podcast/"
     }
   ]
 }
