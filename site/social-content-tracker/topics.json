@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:10:50.093Z",
+  "generatedAt": "2026-12-30T07:49:34.097Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,56 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator",
+      "source": "CNX Software",
+      "date": "2026-12-30",
+      "product": "ESP32 Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "In February 2026, Olimex introduced the ESP32-P4-PC SBC powered by an ESP32-P4 dual-core RISC-V microcontroller with HDMI video output, Ethernet, four USB 2.0 ports, a 3.5mm audio jack, and more. Basically everything you need for a basic PC. But at the time,...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/30/run-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator/"
+    },
+    {
+      "title": "Open-source Wi-Fi HaLow router firmware targets Heltec RC32-68 and XIAO ESP32S3 platforms",
+      "source": "CNX Software",
+      "date": "2026-12-30",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Oshri Almig’s HaLowRouter is an open-source Wi-Fi HaLow router firmware for the Heltec RC32-68 ESP32-S3 + MM6108 devices, or the Seeed Studio XIAO ESP32S3 board with a compatible Wi-Fi HaLow Module. Two RC32s make a long-range 802.11ah IP link: one plugs into...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Open-source Wi-Fi HaLow router firmware targets Heltec RC32-68 and XIAO ESP32S3 platforms\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms/"
+    },
     {
       "title": "$99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server)",
       "source": "CNX Software",
@@ -60,6 +110,31 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/"
+    },
+    {
+      "title": "Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning",
+      "source": "CNX Software",
+      "date": "2026-12-29",
+      "product": "ESP32 Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "Hiwonder WonderDuck is a 15-DOF bipedal robot duck based on a Rockchip RK3566 quad-core Cortex-A55 processor and an AT32 microcontroller, designed for reinforcement learning (RL), computer vision, and robotics education. The robot comes with 1GB of LPDDR4...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/"
     },
     {
       "title": "Rockchip RK3588 gets additional open-source Windows 11 GPU & VPU drivers",
@@ -381,31 +456,6 @@
       "date": "2026-12-25"
     },
     {
-      "title": "BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver",
-      "source": "CNX Software",
-      "date": "2026-12-24",
-      "product": "ESP32 Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "Tomeu Vizoso has been working on open-source NPU drivers for accelerators found in the Rockchip RK3588 and Amlogic A311 for several years. His latest project, called Thames, brings an open-source NPU driver to the 4 TOPS (2x C7x DSP cores @ 2 TOPS) found in...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/"
-    },
-    {
       "title": "Viasat selects Rocket Lab to provide satellite buses for Equatys constellation",
       "source": "IoT Now",
       "date": "2026-12-24",
@@ -429,6 +479,31 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Viasat selects Rocket Lab to provide satellite buses for Equatys constellation\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/24/159881-viasat-rocket-lab-satellite-buses-equatys-constellation/"
+    },
+    {
+      "title": "BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver",
+      "source": "CNX Software",
+      "date": "2026-12-24",
+      "product": "ESP32 Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "Tomeu Vizoso has been working on open-source NPU drivers for accelerators found in the Rockchip RK3588 and Amlogic A311 for several years. His latest project, called Thames, brings an open-source NPU driver to the 4 TOPS (2x C7x DSP cores @ 2 TOPS) found in...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/"
     },
     {
       "title": "CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance",
@@ -2581,89 +2656,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Windows 10/11 Arm on Rockchip RK3576 boards with open UEFI firmware, GPU and NPU drivers, MaskROM installer\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/02/windows-10-11-arm-on-rockchip-rk3576-boards-with-open-uefi-firmware-gpu-and-npu-drivers-maskrom-installer/"
-    },
-    {
-      "title": "TNY-360 – An ESP32-S3 quadruped robot with 200Hz closed-loop control and modified MG996R servos",
-      "source": "CNX Software",
-      "date": "2026-12-02",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "TNY Robotics has developed the TNY-360 V2, an open-source hardware, ESP32-S3-powered, 3D-printable quadruped robot dog. It uses twelve modified MG996R servomotors with analog position feedback, a 200Hz motion control loop, and a modular PCB architecture for...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "TNY-360 – An ESP32-S3 quadruped robot with 200Hz closed-loop control and modified MG996R servos\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/"
-    },
-    {
-      "title": "Robustel introduces LG5120 Building Edge Controller: Powered by Niagara",
-      "source": "IoT Now",
-      "date": "2026-12-02",
-      "product": "LoRa Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "LoRa",
-        "LPWAN",
-        "Smart City"
-      ],
-      "value": "Useful for turning current industry news into content about smart city, utility metering, asset tracking, and low-power wide-area IoT scenarios.",
-      "summary": "Robustel's LG5120 Building Edge Controller gains Powered by Niagara status, combining Niagara 4 Station, LoRaWAN and 4G/LTE to simplify building retrofits. The post Robustel introduces LG5120 Building Edge Controller: Powered by Niagara appeared first on IoT...",
-      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
-      "post": "Robustel introduces LG5120 Building Edge Controller: Powered by Niagara\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/02/159636-robustel-lg5120-building-edge-controller-powered-by-niagara/"
-    },
-    {
-      "title": "IoT Now Contract Win List – November 2026",
-      "source": "IoT Now",
-      "date": "2026-12-02",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "The IoT Now Contract Win List for November 2026 shows the Internet of Things contracts placed worldwide and reported in the last months. Get the inside track on who’s winning what … Continued The post IoT Now Contract Win List – November 2026 appeared first...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "IoT Now Contract Win List – November 2026\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/02/159632-iot-now-contract-win-list-november-2026/"
     }
   ]
 }
